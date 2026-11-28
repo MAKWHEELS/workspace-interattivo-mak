@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catene professionali Weissenfels ed ElastoGrip</title>
+<meta name="description" content="Catene da neve professionali Weissenfels per camion, autobus, furgoni, trattori, pale, mezzi da cantiere e sgombero neve, e ramponi ElastoGrip per cingoli. Scegli il mezzo, metti la misura del pneumatico o del cingolo e chiedi informazioni su WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Catene professionali Weissenfels · trova la catena per il tuo mezzo">
+<meta property="og:description" content="Dai 4 ai 42 pollici, più i ramponi ElastoGrip per cingoli in gomma. Scegli il mezzo, metti la misura e mandami la richiesta su WhatsApp.">
+<meta property="og:image" content="https://makwheels.github.io/workspace-interattivo-mak/stefania/catene-professionali/anteprima.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://makwheels.github.io/workspace-interattivo-mak/stefania/catene-professionali/">
+<meta name="theme-color" content="#da2128">
+<link rel="apple-touch-icon" href="icona.png">
+<style>
+:root{
+  --red:#da2128; --ink:#14161a; --mute:#5d626b; --card:#f3f4f6; --line:#e2e4e8; --bg:#fff; --verde:#25d366; --neve:#eaf2fb;
+  --titolo:"DIN Condensed","Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;
+  --testo:"Avenir Next",-apple-system,system-ui,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--testo);font-size:16px;line-height:1.4}
+body{padding-top:calc(56px + env(safe-area-inset-top));padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.wrap{max-width:540px;margin:0 auto;overflow:hidden}
+h2{font-family:var(--titolo);font-weight:700;font-size:32px;letter-spacing:.5px;margin:0 0 4px;text-transform:uppercase;line-height:1}
+h2 em{font-style:normal;color:var(--red)}
+h2 small{font-family:var(--testo);font-size:14px;color:var(--mute);text-transform:none;letter-spacing:0;font-weight:600;margin-right:6px;vertical-align:4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+section{padding:28px 16px 6px}
+.hero{position:relative;overflow:hidden;line-height:0}
+.hero img{width:100%;height:auto;display:block}
+.fiocchi{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.fiocchi i{position:absolute;top:-10px;border-radius:50%;background:#fff;box-shadow:0 0 4px rgba(120,160,210,.9);opacity:.9;animation:cade linear infinite}
+@keyframes cade{to{transform:translate(var(--x),105vh)}}
+
+.avviso{position:fixed;top:0;left:0;right:0;z-index:25;display:flex;align-items:center;justify-content:center;gap:10px;
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;line-height:1.3;
+  box-shadow:0 4px 16px rgba(0,0,0,.25);transition:transform .35s}
+.avviso span{max-width:470px}
+.avviso i{flex:none;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;animation:giu 1.6s infinite}
+@keyframes giu{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.avviso.via{transform:translateY(-110%)}
+#secCerca{scroll-margin-top:10px}
+
+/* mezzi */
+.mezzi{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mezzi button{font:inherit;display:flex;align-items:center;gap:10px;text-align:left;background:var(--card);color:var(--ink);border:2px solid transparent;border-radius:14px;padding:10px 10px;min-height:62px;cursor:pointer}
+.mezzi button span{font-size:26px;line-height:1;flex:none}
+.mezzi button b{display:block;font-size:14px;line-height:1.15}
+.mezzi button small{display:block;font-size:12px;color:var(--mute);line-height:1.15;margin-top:2px}
+.mezzi button.on{border-color:var(--red);background:#fff;box-shadow:0 4px 14px rgba(218,33,40,.15)}
+.mezzi button.on small{color:var(--red)}
+
+.card{background:var(--card);border-radius:16px;padding:14px}
+.passo{margin-top:14px}
+label.f{display:block;font-size:12px;color:var(--mute);margin:12px 0 6px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+label.f:first-child{margin-top:0}
+select,input[type=text],input[type=search],input[type=number],textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 12px}
+textarea{font-size:16px;min-height:70px;resize:vertical}
+select{-webkit-appearance:none;appearance:none;padding-right:28px;
+  background-image:linear-gradient(45deg,transparent 50%,var(--red) 50%),linear-gradient(135deg,var(--red) 50%,transparent 50%);
+  background-position:calc(100% - 15px) 50%,calc(100% - 9px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.due{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cerca{position:relative}
+.cerca input{padding-left:40px;font-size:19px;font-weight:600}
+.cerca::before{content:"";position:absolute;left:14px;top:50%;width:13px;height:13px;margin-top:-9px;border:2.5px solid var(--red);border-radius:50%}
+.cerca::after{content:"";position:absolute;left:27px;top:50%;width:7px;height:2.5px;margin-top:4px;background:var(--red);transform:rotate(45deg)}
+.sugg{display:grid;gap:6px;margin-top:8px}
+.sugg button{font:inherit;display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);cursor:pointer}
+.sugg button b{font-family:var(--titolo);font-size:22px;line-height:1;padding-top:3px}
+.sugg button i{font-style:normal;font-size:12px;color:var(--mute)}
+.sugg button span{font-size:12px;font-weight:700;color:var(--red);white-space:nowrap}
+.oppure{font-size:13px;color:var(--mute);margin:12px 0 0;display:flex;align-items:center;gap:8px}
+.oppure::before,.oppure::after{content:"";flex:1;height:1px;background:#d3d6db}
+.vuoto{margin-top:12px;background:#fff;border-radius:14px;padding:14px 12px;border:2px dashed #cfd2d8;font-size:14px;color:var(--mute)}
+.esempi{font-size:13px;color:var(--mute);margin-top:6px}
+.esempi button{font:inherit;font-size:13px;border:0;background:none;color:var(--red);font-weight:700;padding:0 2px;text-decoration:underline;cursor:pointer}
+
+/* risultati */
+.esiti{margin-top:14px;display:grid;gap:10px}
+.esiti .titolo{font-family:var(--titolo);font-size:28px;line-height:1;padding-top:4px}
+.esiti .titolo small{display:block;font-family:var(--testo);font-size:13px;color:var(--mute);font-weight:600;margin-top:4px}
+.gruppo{font-size:12px;text-transform:uppercase;letter-spacing:1px;font-weight:700;color:var(--red);margin-top:6px}
+.gruppo.altre{color:var(--mute)}
+.pr{display:grid;grid-template-columns:76px 1fr;gap:12px;background:#fff;border-radius:14px;padding:10px;border:2px solid var(--line)}
+.pr.top{border-color:var(--red)}
+.pr img{width:76px;height:92px;object-fit:contain;border-radius:8px;background:#fff}
+.pr.larga img{height:60px;object-fit:cover}
+.pr .tx{min-width:0;font-size:13px;color:var(--mute);line-height:1.3}
+.pr .tx b{display:block;color:var(--ink);font-family:var(--titolo);font-size:23px;line-height:1;padding-top:3px;text-transform:uppercase}
+.pr .tx b sup{font-family:var(--testo);font-size:10px;font-weight:800;letter-spacing:.5px;background:var(--red);color:#fff;border-radius:5px;padding:2px 5px;vertical-align:5px;margin-left:4px}
+.pr .tx .uso{display:block;font-size:12px;font-weight:700;color:var(--red);margin:2px 0 4px}
+.pr .op{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.pr .op span{font-size:13px;color:var(--ink);line-height:1.25}
+.pr .op span i{display:block;font-style:normal;font-size:11px;color:var(--mute)}
+.pr button{font:inherit;font-weight:700;font-size:13px;border:0;border-radius:10px;background:var(--ink);color:#fff;padding:10px 11px;white-space:nowrap;cursor:pointer;flex:none}
+.pr button.fatto{background:var(--red)}
+.pop{animation:pop .4s}
+@keyframes pop{40%{transform:scale(1.03)}}
+
+/* richiesta */
+.ric .riga{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.ric .riga:first-child{border-top:0}
+.ric .riga img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:8px}
+.ric .info{font-size:12px;color:var(--mute);line-height:1.25;min-width:0}
+.ric .info b{display:block;color:var(--ink);font-size:14px}
+.qta{display:flex;align-items:center;background:#fff;border:1px solid var(--red);border-radius:12px}
+.qta button{width:34px;height:40px;border:0;background:none;color:var(--ink);font-size:21px;cursor:pointer}
+.qta b{min-width:24px;text-align:center;font-family:var(--titolo);font-size:22px;padding-top:4px}
+.qta small{font-size:10px;color:var(--mute);margin-right:4px}
+.niente{font-size:14px;color:var(--mute);padding:4px 0}
+.salta{animation:salta .45s}
+@keyframes salta{30%{transform:scale(1.03)}60%{transform:scale(.99)}}
+
+/* gamma */
+.gamma{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.gamma div{background:var(--neve);border-radius:12px;padding:8px 6px;text-align:center;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.gamma div.vista{opacity:1;transform:none}
+.gamma img{width:100%;height:78px;object-fit:contain;mix-blend-mode:multiply;display:block}
+.gamma b{display:block;font-family:var(--titolo);font-size:17px;text-transform:uppercase;line-height:1;margin-top:5px;padding-top:2px}
+.gamma span{display:block;font-size:11px;color:var(--mute);line-height:1.2;margin-top:3px}
+.eg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.eg img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+.punti{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.punti li{padding-left:22px;position:relative}
+.punti li::before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}
+
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:14px;padding:15px 10px;font-weight:600}
+.btn.b2b{background:var(--ink);color:#fff}
+footer{padding:26px 16px 10px;text-align:center;color:var(--mute);font-size:13px}
+footer img{width:150px;display:block;margin:0 auto 10px}
+footer b{color:var(--ink)}
+
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.96) 30%)}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;max-width:508px;margin:0 auto;
+  background:var(--verde);color:#062e16;text-decoration:none;font-weight:800;font-size:18px;border-radius:16px;padding:16px;
+  animation:pulsa 2.4s infinite}
+.cta a svg{width:24px;height:24px;fill:currentColor;flex:none}
+@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}60%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .fiocchi{display:none}
+  .gamma div{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="avviso" id="avviso" href="#secCerca">
+  <span><b>Trova la catena:</b> scegli il mezzo e metti la misura, ti dico cosa va bene</span><i>↓</i>
+</a>
+<div class="wrap">
+
+<div class="hero">
+  <img src="locandina.jpg?v=1" alt="Catene da neve professionali Weissenfels: ogni mezzo che lavora d'inverno, dai 4 ai 42 pollici. Camion, autobus, trattori, pale gommate, terne, mezzi da cantiere, sgombero neve, muletti, mezzi speciali. Novità ElastoGrip per cingoli in gomma." width="1080" height="1350">
+  <div class="fiocchi" id="fiocchi"></div>
+</div>
+
+<section id="secCerca">
+  <h2><small>1</small>Che <em>mezzo</em> è?</h2>
+  <p class="sub">Così ti metto per prime le catene giuste per il lavoro che fai.</p>
+  <div class="mezzi" id="mezzi"></div>
+
+  <div class="passo" id="passo" hidden>
+    <h2 id="passoTit"><small>2</small>La <em>misura</em></h2>
+    <p class="sub" id="passoSub"></p>
+    <div class="card" id="passoBox"></div>
+  </div>
+  <div id="esito"></div>
+</section>
+
+<section>
+  <h2>La tua <em>richiesta</em></h2>
+  <p class="sub">Aggiungi i prodotti dalla ricerca, poi mandami tutto su WhatsApp: ti rispondo con disponibilità e prezzo.</p>
+  <div class="card ric" id="ric">
+    <div id="righe"></div>
+    <label class="f" for="altro">Non trovi la misura o hai un altro mezzo?</label>
+    <textarea id="altro" placeholder="Scrivi qui la misura del pneumatico o del cingolo, il mezzo, quante ruote o assi…"></textarea>
+    <label class="f" for="azienda">Azienda o officina (facoltativo)</label>
+    <input type="text" id="azienda" placeholder="Nome dell'azienda" autocomplete="organization">
+  </div>
+</section>
+
+<section>
+  <h2>La <em>gamma</em> Weissenfels</h2>
+  <p class="sub">Catene professionali dai 4 ai 42 pollici.</p>
+  <div class="gamma" id="gamma"></div>
+</section>
+
+<section>
+  <h2><em>Novità</em> ElastoGrip</h2>
+  <p class="sub">Per miniescavatori e minipale con cingoli in gomma, da 4 a 10 tonnellate. Nessuna modifica al cingolo.</p>
+  <div class="eg">
+    <img src="../../comune/catene-professionali/foto/eg-foto.jpg" alt="Miniescavatore con ElastoGrip sui cingoli in gomma" loading="lazy">
+    <img src="../../comune/catene-professionali/foto/eg-montaggio.jpg" alt="Montaggio delle barre ElastoGrip nelle scanalature del cingolo" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <h2>Da sapere</h2>
+  <ul class="punti">
+    <li>Le catene vanno sulle <b>ruote motrici</b>. Su motrici e semirimorchi anche sul penultimo asse.</li>
+    <li>Mezzi movimento terra: dimmi anche il <b>profilo del pneumatico</b> (L2, L3, L4, L5) e la marca, perché la catena può cambiare.</li>
+    <li>Ruote <b>gemellate</b>, poco spazio tra gomma e passaruota o pneumatici ricostruiti: chiedimi prima, servono le quote.</li>
+    <li>Cingoli: per l'acciaio servono <b>larghezza della suola</b> e peso operativo; ElastoGrip va bene con qualsiasi larghezza e profilo.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="btns">
+    <a class="btn" href="tel:+393279020929">📞 Chiamami</a>
+    <a class="btn b2b" href="https://b2bshop.makwheels.it/" target="_blank" rel="noopener">🛒 Portale B2B</a>
+  </div>
+</section>
+
+<footer><b>Stefania Santiglia</b> · Agente MAK · 327 902 0929<br>Misure dal listino Weissenfels 2026/27 e dal catalogo Hettec. Disponibilità e prezzo te li confermo io.</footer>
+</div>
+
+<div class="cta"><a id="wa" href="#" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+  <span id="waTesto">Scrivimi su WhatsApp</span></a></div>
+
+<script src="../../comune/catene-professionali/misure.js?v=1"></script>
+<script src="../../comune/catene-professionali/prodotti.js?v=1"></script>
+<script>
+const TELEFONO = "393279020929", NOME = "Stefania";
+
+document.addEventListener("DOMContentLoaded", () => {
+  const $ = id => document.getElementById(id);
+  const mm = v => v ? String(v).replace(".", ",") + " mm" : "";
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  const cifre = s => String(s).replace(/[^0-9]/g, "");
+
+  /* fiocchi */
+  const fi = $("fiocchi");
+  for (let k = 0; k < 24; k++) {
+    const i = document.createElement("i"), s = 3 + Math.random() * 6;
+    i.style.cssText = "left:" + (Math.random() * 100) + "%;width:" + s + "px;height:" + s + "px;animation-duration:" + (7 + Math.random() * 9) + "s;animation-delay:-" + (Math.random() * 12) + "s;--x:" + (Math.random() * 60 - 30) + "px";
+    fi.appendChild(i);
+  }
+
+  let uso = null;          // utilizzo scelto
+  let misuraScelta = "";   // testo della misura o del cingolo, per il messaggio
+
+  /* 1. mezzi */
+  UTILIZZI.forEach(u => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.innerHTML = '<span>' + u.ico + '</span><div><b>' + u.nome + '</b>' + (u.sub ? '<small>' + u.sub + '</small>' : '') + '</div>';
+    b.addEventListener("click", () => scegliUso(u, b));
+    $("mezzi").appendChild(b);
+  });
+
+  function scegliUso(u, b) {
+    uso = u; misuraScelta = "";
+    [...$("mezzi").children].forEach(x => x.classList.toggle("on", x === b));
+    $("passo").hidden = false;
+    $("esito").innerHTML = "";
+    if (u.tipo === "gomma") formPneumatico();
+    else if (u.tipo === "cingolo-gomma") formCingolo(false);
+    else formCingolo(true);
+    aggiornaWa();
+    setTimeout(() => $("passo").scrollIntoView({behavior: "smooth", block: "start"}), 60);
+  }
+
+  /* 2a. misura del pneumatico */
+  const IDX = MISURE.map((r, i) => ({i, m: r[0], note: r[1], fam: r[2], d: cifre(r[0]), diam: parseFloat(r[0].match(/[\d.]+$/)[0])}));
+  const DIAM = [...new Set(IDX.map(x => x.diam))].sort((a, b) => a - b);
+  const etichetta = x => x.m + (x.note ? " · " + x.note : "");
+
+  function formPneumatico() {
+    $("passoTit").innerHTML = '<small>2</small>La <em>misura</em> del pneumatico';
+    $("passoSub").textContent = "La trovi sul fianco della gomma. Scrivila come vuoi: 315/80 R22.5, 31580225, 18x7-8, 12.4 R24…";
+    $("passoBox").innerHTML =
+      '<label class="f" for="q">Scrivi la misura</label>' +
+      '<div class="cerca"><input type="search" id="q" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Es. 315/80 R22.5"></div>' +
+      '<div class="esempi">Prova: <button type="button" data-q="315/80 R22.5">315/80 R22.5</button> <button type="button" data-q="480/70 R24">480/70 R24</button> <button type="button" data-q="215/75 R16">215/75 R16</button></div>' +
+      '<div class="sugg" id="sugg"></div>' +
+      '<div class="oppure">oppure sfoglia</div>' +
+      '<div class="due" style="margin-top:10px"><select id="selD" aria-label="Diametro del cerchio"></select><select id="selM" aria-label="Misura" disabled></select></div>';
+    const q = $("q"), selD = $("selD"), selM = $("selM");
+    selD.add(new Option("Cerchio Ø", ""));
+    DIAM.forEach(d => selD.add(new Option(String(d).replace(".", ",") + "″", d)));
+    selM.add(new Option("Misura", ""));
+    selD.addEventListener("change", () => {
+      selM.innerHTML = ""; selM.add(new Option("Misura", ""));
+      IDX.filter(x => String(x.diam) === selD.value).forEach(x => selM.add(new Option(etichetta(x), x.i)));
+      selM.disabled = !selD.value;
+    });
+    selM.addEventListener("change", () => { if (selM.value !== "") mostraPneumatico(IDX[+selM.value]); });
+    q.addEventListener("input", () => suggerisci(q.value));
+    $("passoBox").querySelectorAll(".esempi button").forEach(b => b.addEventListener("click", () => { q.value = b.dataset.q; suggerisci(q.value); }));
+  }
+
+  function suggerisci(testo) {
+    const s = $("sugg"), d = cifre(testo);
+    s.innerHTML = "";
+    if (d.length < 3) { $("esito").innerHTML = ""; return; }
+    let trovate = IDX.filter(x => x.d.startsWith(d));
+    if (!trovate.length) trovate = IDX.filter(x => x.d.includes(d));
+    const esatte = trovate.filter(x => x.d === d);
+    if (esatte.length) trovate = esatte.concat(trovate.filter(x => x.d !== d));
+    if (!trovate.length) {
+      s.innerHTML = '<div class="vuoto">Questa misura non è nelle tabelle Weissenfels. Scrivila nella richiesta qui sotto: la verifico io in sede.</div>';
+      misuraScelta = testo.trim(); $("esito").innerHTML = ""; aggiornaWa();
+      return;
+    }
+    trovate.slice(0, 8).forEach(x => {
+      const b = document.createElement("button");
+      b.type = "button";
+      const n = Object.keys(x.fam).length;
+      b.innerHTML = '<div><b>' + esc(x.m) + '</b>' + (x.note ? ' <i>' + esc(x.note) + '</i>' : '') + '</div><span>' + n + (n === 1 ? ' catena' : ' catene') + ' →</span>';
+      b.addEventListener("click", () => { s.innerHTML = ""; $("q").value = x.m; mostraPneumatico(x); });
+      s.appendChild(b);
+    });
+    if (trovate.length > 8) s.insertAdjacentHTML("beforeend", '<div class="esempi">Altre ' + (trovate.length - 8) + ' misure: scrivi qualche cifra in più.</div>');
+    if (esatte.length) {
+      /* misura scritta per intero: apro subito la variante con più catene, le altre restano come link */
+      const best = esatte.slice().sort((p, q) => Object.keys(q.fam).length - Object.keys(p.fam).length)[0];
+      const altre = esatte.filter(x => x !== best);
+      s.innerHTML = altre.length ? '<div class="esempi">Altre varianti: </div>' : "";
+      altre.forEach(x => {
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = etichetta(x);
+        b.addEventListener("click", () => mostraPneumatico(x));
+        s.firstChild.appendChild(b);
+      });
+      mostraPneumatico(best, true);
+    }
+  }
+
+  function mostraPneumatico(x, fermo) {
+    misuraScelta = etichetta(x);
+    const box = document.createElement("div");
+    box.className = "esiti";
+    box.innerHTML = '<div class="titolo">' + esc(x.m) + '<small>' + (x.note ? esc(x.note) + " · " : "") + Object.keys(x.fam).length + ' catene Weissenfels per questa misura</small></div>';
+    const tutte = Object.keys(LINEE).filter(k => x.fam[k]);
+    const prima = uso && uso.linee ? uso.linee.filter(k => x.fam[k]) : tutte;
+    const dopo = tutte.filter(k => !prima.includes(k));
+    if (uso && uso.linee) box.insertAdjacentHTML("beforeend", '<div class="gruppo">' + (prima.length ? 'Consigliate per ' + esc(uso.nome.toLowerCase()) : 'Per ' + esc(uso.nome.toLowerCase()) + ' su questa misura non c\'è una linea dedicata: guarda queste o chiedimi') + '</div>');
+    prima.forEach((k, i) => box.appendChild(schedaCatena(k, x, i === 0 && uso)));
+    if (dopo.length) {
+      box.insertAdjacentHTML("beforeend", '<div class="gruppo altre">Vanno anche su questa misura</div>');
+      dopo.forEach(k => box.appendChild(schedaCatena(k, x, false)));
+    }
+    $("esito").innerHTML = ""; $("esito").appendChild(box);
+    box.classList.add("pop");
+    aggiornaWa();
+    if (!fermo) setTimeout(() => box.scrollIntoView({behavior: "smooth", block: "start"}), 60);
+  }
+
+  function schedaCatena(k, x, top) {
+    const li = LINEE[k];
+    const d = document.createElement("div");
+    d.className = "pr" + (top ? " top" : "");
+    d.innerHTML = '<img src="' + li.foto + '" alt="' + li.nome + '" loading="lazy"><div class="tx"><b>' + li.nome + '</b><span class="uso">' + li.uso + '</span>' + li.frase + '</div>';
+    const tx = d.querySelector(".tx");
+    x.fam[k].forEach(o => {
+      const [maglia, gr, cod] = o;
+      const det = k === "ASX" ? "Fatta sulla misura" + (maglia ? " · maglia " + mm(maglia) : "")
+                : k === "RTR" ? "Misura catena " + gr
+                : "Maglia " + mm(maglia) + (gr ? " · misura catena " + gr : "");
+      const r = document.createElement("div");
+      r.className = "op";
+      r.innerHTML = '<span>' + det + '<i>cod. ' + cod + '</i></span>';
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = "+ Chiedi";
+      b.addEventListener("click", () => {
+        aggiungi({chiave: k + "|" + cod + "|" + x.m, nome: li.nome, foto: li.foto, misura: etichetta(x), det: (det.charAt(0).toLowerCase() + det.slice(1)) + ", cod. " + cod, unita: "paia"});
+        b.textContent = "✓ Aggiunta"; b.classList.add("fatto");
+      });
+      r.appendChild(b);
+      tx.appendChild(r);
+    });
+    return d;
+  }
+
+  /* 2b. cingoli */
+  function formCingolo(acciaio) {
+    $("passoTit").innerHTML = '<small>2</small>Il <em>cingolo</em>';
+    $("passoSub").textContent = acciaio ? "Peso operativo della macchina e larghezza della suola del cingolo." : "Peso operativo della macchina; la larghezza del cingolo se la sai.";
+    const pesi = acciaio ? [["", "Peso operativo"], ["10", "Fino a 10 t"], ["40", "Da 10 a 40 t"], ["90", "Oltre 40 t"]]
+                         : [["", "Peso operativo"], ["3", "Fino a 4 t"], ["7", "Da 4 a 7 t"], ["10", "Da 7 a 10 t"], ["99", "Oltre 10 t"]];
+    const larg = acciaio ? ["400", "450", "500", "550", "600", "650", "700", "750", "800", "900"] : ["230", "250", "300", "320", "350", "400", "450", "500"];
+    $("passoBox").innerHTML =
+      '<div class="due"><div><label class="f" for="peso">Peso operativo</label><select id="peso">' + pesi.map(p => '<option value="' + p[0] + '">' + p[1] + '</option>').join("") + '</select></div>' +
+      '<div><label class="f" for="larg">Larghezza ' + (acciaio ? 'suola' : 'cingolo') + '</label><select id="larg"><option value="">Non lo so</option>' + larg.map(l => '<option value="' + l + '">' + l + ' mm</option>').join("") + '</select></div></div>' +
+      '<label class="f" for="mod">Marca e modello della macchina</label><input type="text" id="mod" placeholder="Es. Kubota KX080-4">';
+    ["peso", "larg", "mod"].forEach(id => $(id).addEventListener(id === "mod" ? "input" : "change", () => mostraCingolo(acciaio)));
+  }
+
+  function mostraCingolo(acciaio) {
+    const p = $("peso").value, l = $("larg").value, mod = $("mod").value.trim();
+    const pesoTx = $("peso").selectedOptions[0].textContent;
+    misuraScelta = (acciaio ? "cingolo in acciaio" : "cingolo in gomma") + (p ? ", " + pesoTx.toLowerCase() : "") + (l ? ", " + l + " mm" : "") + (mod ? ", " + mod : "");
+    aggiornaWa();
+    if (!p) { $("esito").innerHTML = '<div class="vuoto" style="margin-top:12px">Scegli il peso operativo della macchina.</div>'; return; }
+    const pv = +p, lv = +l;
+    let chiavi;
+    if (!acciaio) {
+      chiavi = [];
+      if (pv === 10) chiavi = ["EGRIP"].concat(!l || lv === 400 || lv === 450 ? ["PRIME", "APEX"] : []);
+      else if (pv === 7) chiavi = ["EGRIP"];
+    } else {
+      chiavi = (pv === 10 ? ["GC", "GCP"] : pv === 40 ? ["GS", "GX", "GF"] : []).filter(k => !l || (lv >= RAMPONI[k].larg[0] && lv <= RAMPONI[k].larg[1]));
+    }
+    const box = document.createElement("div");
+    box.className = "esiti";
+    box.innerHTML = '<div class="titolo">' + (acciaio ? 'Cingolo in acciaio' : 'Cingolo in gomma') + '<small>' + esc(pesoTx) + (l ? ' · ' + l + ' mm' : '') + (mod ? ' · ' + esc(mod) : '') + '</small></div>';
+    if (!chiavi.length) {
+      box.insertAdjacentHTML("beforeend", '<div class="vuoto">' + (acciaio && pv === 90 ? 'Per le macchine oltre 40 t i ramponi si fanno su richiesta.' : 'Per questa macchina non c\'è un prodotto a catalogo.') + ' Aggiungi la richiesta e la verifico io con Weissenfels.</div>');
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn"; b.style.cssText = "border:0;width:100%;font:inherit;font-weight:700;cursor:pointer";
+      b.textContent = "+ Chiedi una soluzione per questo cingolo";
+      b.addEventListener("click", () => { aggiungi({chiave: "cingolo|" + misuraScelta, nome: "Ramponi per cingolo", foto: FOTO + (acciaio ? "gs" : "eg") + ".jpg", misura: misuraScelta, det: "da verificare", unita: "kit"}); b.textContent = "✓ Aggiunta"; });
+      box.appendChild(b);
+    } else {
+      box.insertAdjacentHTML("beforeend", '<div class="gruppo">Vanno bene per la tua macchina</div>');
+      chiavi.forEach((k, i) => {
+        const r = RAMPONI[k];
+        const d = document.createElement("div");
+        d.className = "pr larga" + (i === 0 ? " top" : "");
+        d.innerHTML = '<img src="' + r.foto + '" alt="' + r.nome + '" loading="lazy"><div class="tx"><b>' + r.nome + (r.novita ? '<sup>NOVITÀ</sup>' : '') + '</b><span class="uso">Hettec · distribuito da Weissenfels</span>' + r.frase +
+          '<div class="op"><span>' + r.dett + (k === "EGRIP" ? '<i>La misura giusta te la dico io in base a macchina e cingolo</i>' : '') + '</span></div></div>';
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = "+ Chiedi";
+        b.addEventListener("click", () => { aggiungi({chiave: k + "|" + misuraScelta, nome: r.nome, foto: r.foto, misura: misuraScelta, det: "", unita: "kit"}); b.textContent = "✓ Aggiunta"; b.classList.add("fatto"); });
+        d.querySelector(".op").appendChild(b);
+        box.appendChild(d);
+      });
+    }
+    $("esito").innerHTML = ""; $("esito").appendChild(box);
+    box.classList.add("pop");
+  }
+
+  /* richiesta */
+  const ric = new Map();
+  function aggiungi(o) {
+    if (ric.has(o.chiave)) ric.get(o.chiave).q++;
+    else ric.set(o.chiave, Object.assign({q: 1}, o));
+    disegna(true);
+  }
+  function disegna(anima) {
+    const box = $("righe");
+    box.innerHTML = "";
+    if (!ric.size) box.innerHTML = '<div class="niente">Ancora niente: cerca qui sopra e tocca «+ Chiedi».</div>';
+    ric.forEach((r, k) => {
+      const d = document.createElement("div");
+      d.className = "riga";
+      d.innerHTML = '<img src="' + r.foto + '" alt=""><div class="info"><b>' + esc(r.nome) + '</b>' + esc(r.misura) + (r.det ? ' · ' + esc(r.det) : '') + '</div>' +
+        '<div class="qta"><button type="button" aria-label="Meno">−</button><b>' + r.q + '</b><small>' + (r.unita === "paia" ? (r.q === 1 ? "paio" : "paia") : (r.q === 1 ? "kit" : "kit")) + '</small><button type="button" aria-label="Più">+</button></div>';
+      const bt = d.querySelectorAll(".qta button");
+      bt[0].addEventListener("click", () => { r.q--; if (r.q <= 0) ric.delete(k); disegna(true); });
+      bt[1].addEventListener("click", () => { if (r.q < 99) { r.q++; disegna(true); } });
+      box.appendChild(d);
+    });
+    if (anima) { $("ric").classList.remove("salta"); void $("ric").offsetWidth; $("ric").classList.add("salta"); }
+    aggiornaWa();
+  }
+  $("altro").addEventListener("input", aggiornaWa);
+  $("azienda").addEventListener("input", aggiornaWa);
+
+  function aggiornaWa() {
+    const righe = [...ric.values()];
+    const altro = $("altro").value.trim(), az = $("azienda").value.trim();
+    let t;
+    if (righe.length) {
+      t = "Ciao " + NOME + ", vorrei informazioni e prezzo per:\n" +
+        righe.map(r => "• " + r.nome + " per " + r.misura + (r.det ? " (" + r.det + ")" : "") + ": " + r.q + " " + (r.unita === "paia" ? (r.q === 1 ? "paio" : "paia") : "kit")).join("\n");
+    } else if (uso) {
+      t = "Ciao " + NOME + ", mi servono catene da neve o ramponi per " + uso.nome.toLowerCase() + (misuraScelta ? " (" + misuraScelta + ")" : "") + ". Mi dai qualche informazione?";
+    } else {
+      t = "Ciao " + NOME + ", mi interessano le catene da neve professionali Weissenfels / ElastoGrip. Mi dai qualche informazione?";
+    }
+    if (uso && righe.length) t += "\nMezzo: " + uso.nome.toLowerCase();
+    if (altro) t += "\nNote: " + altro;
+    if (az) t += "\nAzienda: " + az;
+    $("wa").href = "https://wa.me/" + TELEFONO + "?text=" + encodeURIComponent(t);
+    const n = righe.reduce((a, r) => a + r.q, 0);
+    $("waTesto").textContent = righe.length ? "Invia la richiesta (" + righe.length + (righe.length === 1 ? " prodotto)" : " prodotti)") : "Scrivimi su WhatsApp";
+  }
+
+  /* gamma */
+  Object.values(LINEE).forEach(li => {
+    const d = document.createElement("div");
+    d.innerHTML = '<img src="' + li.foto + '" alt="' + li.nome + '" loading="lazy"><b>' + li.nome + '</b><span>' + li.uso + '</span>';
+    $("gamma").appendChild(d);
+  });
+  const sch = [...$("gamma").children];
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("vista"); io.unobserve(e.target); } }), {threshold: .2});
+    sch.forEach((s, i) => { s.style.transitionDelay = (i % 3) * 100 + "ms"; io.observe(s); });
+  } else sch.forEach(s => s.classList.add("vista"));
+
+  $("avviso").addEventListener("click", e => { e.preventDefault(); $("secCerca").scrollIntoView({behavior: "smooth", block: "start"}); });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => es.forEach(e => $("avviso").classList.toggle("via", e.isIntersecting || e.boundingClientRect.top < 0)), {threshold: [0, .1]}).observe($("secCerca"));
+  }
+  disegna(false);
+});
+</script>
+</body>
+</html>
