@@ -29,7 +29,7 @@ const UTILIZZI = [
 
 /* Hettec (distribuito in Italia da Weissenfels) */
 const RAMPONI = {
-  EGRIP: {nome: "ElastoGrip", foto: FOTO + "eg.jpg", novita: true, frase: "Barre di trazione che si infilano nelle scanalature del cingolo in gomma, unite da una catena. Nessuna modifica al cingolo, si toglie quando vuoi.", dett: "4 misure: Small, Medium, Large, Gigant · montaggio circa 50 minuti per i due lati · neve, ghiaccio, terreno morbido e duro", peso: [4, 10]},
+  EGRIP: {nome: "ElastoGrip", foto: FOTO + "eg.jpg", novita: true, frase: "Barre di trazione che si infilano nelle scanalature del cingolo in gomma, unite da una catena. Nessuna modifica al cingolo, si toglie quando vuoi.", dett: "Macchine da 3 a 10 t · 3 misure: S, M, L · montaggio circa 50 minuti per i due lati · neve, ghiaccio, terreno morbido e duro", peso: [3, 10]},
   PRIME: {nome: "Elasto Prime", foto: FOTO + "ep.jpg", frase: "Ramponi in fusione ad alta resistenza fissati sul cingolo in gomma con ganasce e viti.", dett: "Escavatori compatti 7–10 t · cingolo da 400 o 450 mm · ghiaccio, neve, bosco, terreno ripido", peso: [7, 10]},
   APEX: {nome: "Elasto Apex", foto: FOTO + "ea.jpg", frase: "Come Elasto Prime, con due artigli in più per la tenuta laterale.", dett: "Escavatori compatti 7–10 t · cingolo da 400 o 450 mm · anche pendenze laterali e terreno ghiacciato", peso: [7, 10]},
   GC: {nome: "GEKKO Compact", foto: FOTO + "gc.jpg", frase: "Ramponi da 35 mm avvitati sulle suole del cingolo in acciaio: massima aderenza per le macchine compatte.", dett: "Fino a 10 t · suole da 400 a 700 mm · fango, neve, terreno ripido", peso: [0, 10], larg: [400, 700]},
