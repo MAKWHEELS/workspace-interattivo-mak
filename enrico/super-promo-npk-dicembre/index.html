@@ -372,6 +372,7 @@ document.addEventListener("DOMContentLoaded", () => {
     setTimeout(tick, 1000);
   }
 
+  const paia = n => n + (n === 1 ? " paio" : " paia");
   const somma = i => qta[i].reduce((s, x) => s + x, 0);
   const obiettivo = i => quanti[i] * PACCHETTI[i].pz;
 
@@ -396,7 +397,7 @@ document.addEventListener("DOMContentLoaded", () => {
         t.querySelector('[data-d="-1"]').disabled = qta[i][j] === 0;
         t.querySelector('[data-d="1"]').disabled = s >= ob;
       });
-      r.querySelector(".msg").textContent = !n ? "" : s < ob ? `Mancano ${ob - s} paia` : s > ob ? `${s - ob} paia di troppo` : "Pacchetto completo ✓";
+      r.querySelector(".msg").textContent = !n ? "" : s < ob ? (ob - s === 1 ? "Manca 1 paio" : `Mancano ${ob - s} paia`) : s > ob ? `${paia(s - ob)} di troppo` : "Pacchetto completo ✓";
       if (n) { scelti += n; tot += n * p.prezzo; if (s !== ob) tutto = false; }
     });
     $("vuoto").hidden = scelti > 0;
@@ -418,7 +419,7 @@ document.addEventListener("DOMContentLoaded", () => {
       PACCHETTI.forEach((p, i) => {
         if (!quanti[i]) return;
         testo += "\n*Pacchetto " + p.num + " · " + p.pz + " paia " + p.nome + "*" + (quanti[i] > 1 ? " × " + quanti[i] : "") + " + " + quanti[i] + " espositore da banco omaggio\n";
-        TAGLIE.forEach((t, j) => { if (qta[i][j]) testo += "• " + p.codice(t) + " taglia " + t + ": " + qta[i][j] + " paia\n"; });
+        TAGLIE.forEach((t, j) => { if (qta[i][j]) testo += "• " + p.codice(t) + " taglia " + t + ": " + paia(qta[i][j]) + "\n"; });
         const s = somma(i), ob = obiettivo(i);
         if (s !== ob) testo += "(taglie da completare: " + s + "/" + ob + " paia)\n";
       });
