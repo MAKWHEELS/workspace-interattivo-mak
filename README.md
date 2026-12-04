@@ -179,3 +179,10 @@ Rigenera: `python3 _build/build.py`
 - Sorgente in `Locandine/trk-lead-pedane/` (segnaposto `__NOME__`, `__TEL__`...); copia negli agenti con `Tool/mak-promo-agenti/genera_trk_lead.py`.
 - Due articoli (F1223CCLS120X2, F9023CCLS175X3), pedana da 12 ruote di un unico articolo, massimo 9 pedane anche miste.
 - Prezzo su tutte le ruote dell'ordine: 1 pedana 85 €, 2 pedane 80 €, poi 1 € in meno per pedana fino a 73 €. Nessun conto alla rovescia: la promo non ha una data.
+
+## super-promo-npk-dicembre (azione push, Super Promo NPK del mese, 7–16 dicembre 2026)
+
+- Fonte: locandina NPK «Super Promo del mese» inviata da Matteo il 2026-12-04 (`locandina.jpg` copiata com'è: non ha firma). Validità decisa da Matteo: dal 7 al 16 dicembre 2026.
+- Pacchetto 1: 50 calze Multigrip Light 2.0 (73000SSL01–09) + espositore da banco omaggio, 550 € IVA esclusa. Pacchetto 2: 38 calze Multigrip Re-Grip (73000SSE01–09) + espositore da banco omaggio, 550 € IVA esclusa. Taglie a scelta.
+- Il cliente sceglie uno o più pacchetti, distribuisce i pezzi sulle taglie 1–9 (tasti o numero scritto) fino al totale del pacchetto, scrive l'officina → messaggio WhatsApp all'agente con codici, taglie, pezzi e totale. Conto alla rovescia: prima del 7/12 alla partenza, poi alla fine del 16/12, dopo «Chiedimi le offerte attive».
+- Scheda nella sezione AZIONI PUSH dei 26 agenti. Sorgente in `Campagne/Locandine/super-promo-npk-dicembre/` (claude-workspace), copie con `Tool/mak-promo-agenti/genera_super_promo_npk.py`. Niente «Spiegami a voce».

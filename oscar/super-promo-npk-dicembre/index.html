@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Super Promo NPK del mese</title>
+<meta name="description" content="Super Promo NPK del mese dal 7 al 16 dicembre 2026: pacchetto 1 con 50 calze da neve Multigrip Light 2.0 e pacchetto 2 con 38 calze Multigrip Re-Grip, ciascuno con un espositore da banco in omaggio a 550 euro IVA esclusa. Taglie a scelta. Mandami l'ordine su WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Super Promo NPK del mese · calze da neve + espositore omaggio a 550 € IVA esclusa">
+<meta property="og:description" content="Dal 7 al 16 dicembre: 50 calze Multigrip Light 2.0 oppure 38 calze Multigrip Re-Grip, con espositore da banco in omaggio, a 550 € IVA esclusa. Taglie a scelta: il cliente sceglie pacchetto e taglie e ti manda l&#x27;ordine su WhatsApp.">
+<meta property="og:image" content="https://makwheels.github.io/workspace-interattivo-mak/oscar/super-promo-npk-dicembre/anteprima.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://makwheels.github.io/workspace-interattivo-mak/oscar/super-promo-npk-dicembre/">
+<meta name="theme-color" content="#14161a">
+<link rel="apple-touch-icon" href="icona.png">
+<style>
+:root{
+  --red:#da2128; --ink:#14161a; --mute:#5d626b; --card:#f3f4f6; --line:#e2e4e8; --bg:#fff; --verde:#25d366; --ok:#14833b; --oro:#f5c400;
+  --titolo:"DIN Condensed","Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;
+  --testo:"Avenir Next",-apple-system,system-ui,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--testo);font-size:16px;line-height:1.4}
+body{padding-top:calc(62px + env(safe-area-inset-top));padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.wrap{max-width:540px;margin:0 auto;overflow:hidden}
+h2{font-family:var(--titolo);font-weight:700;font-size:32px;letter-spacing:.5px;margin:0 0 4px;text-transform:uppercase;line-height:1}
+h2 em{font-style:normal;color:var(--red)}
+.sub{color:var(--mute);margin:0 0 16px;font-size:15px}
+section{padding:28px 16px 6px}
+
+.hero{position:relative;overflow:hidden;line-height:0}
+.hero img{width:100%;height:auto;display:block}
+.hero::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:riflesso 5s 1s infinite}
+@keyframes riflesso{0%{left:-60%}35%,100%{left:130%}}
+
+.avviso{position:fixed;top:0;left:0;right:0;z-index:25;display:flex;align-items:center;justify-content:center;gap:10px;
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;line-height:1.3;
+  box-shadow:0 4px 16px rgba(0,0,0,.25);transition:transform .35s}
+.avviso span{max-width:470px}
+.avviso i{flex:none;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;animation:giu 1.6s infinite}
+@keyframes giu{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.avviso.via{transform:translateY(-110%)}
+#secOrdine{scroll-margin-top:70px}
+/* conto alla rovescia */
+.timer{position:fixed;top:0;left:0;right:0;z-index:25;background:var(--ink);color:#fff;text-align:center;
+  padding:calc(8px + env(safe-area-inset-top)) 12px 8px;box-shadow:0 4px 16px rgba(0,0,0,.3);text-decoration:none;display:block}
+.timer small{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--oro);font-weight:700}
+.cifre{display:flex;justify-content:center;gap:10px;font-family:var(--titolo);font-size:28px;line-height:1;margin-top:3px}
+.cifre span b{display:inline-block;min-width:1.25em}
+.cifre span i{font-style:normal;font-size:13px;opacity:.8;margin-left:1px}
+.timer.finita{background:#3f3f46}
+
+.unico .dx s{font-family:var(--titolo);font-size:22px;opacity:.9;text-decoration-color:#fff;text-decoration-thickness:2px}
+.unico .sx small{color:var(--oro)}
+
+
+/* prezzo unico */
+.unico{display:grid;grid-template-columns:1fr auto;border-radius:16px;overflow:hidden;transform:scale(.94);opacity:.4;transition:transform .45s .2s,opacity .45s .2s}
+.unico.vis{transform:none;opacity:1}
+.unico .sx{background:var(--ink);color:#fff;padding:14px 16px}
+.unico .sx small{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:#ff7a7f}
+.unico .sx p{margin:6px 0 0;font-size:16px;font-weight:600;line-height:1.3}
+.unico .dx{background:var(--red);color:#fff;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
+.unico .dx b{font-family:var(--titolo);font-size:58px;line-height:.9;padding-top:6px;white-space:nowrap}
+.unico .dx em{font-style:normal;font-size:14px;font-weight:600}
+/* video tutorial */
+.video{display:block;position:relative;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;line-height:0;background:#000}
+.video img{width:100%;height:auto;display:block;opacity:.85}
+.video .play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.video .play svg{width:30px;height:30px;fill:#fff;margin-left:4px}
+.video .tit{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));line-height:1.3;font-size:14px}
+.video .tit b{display:block;font-size:16px}
+/* da comprati a parte a Tool 8 */
+.salto{display:grid;grid-template-columns:1fr 36px 1.25fr;align-items:stretch}
+.salto .box{border-radius:14px;padding:12px 14px}
+.salto small{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+.salto .singolo{background:var(--card);color:var(--mute)}
+.salto .singolo b{position:relative;display:inline-block;font-family:var(--titolo);font-size:38px;line-height:1;padding-top:6px;color:#8a8f98}
+.salto .singolo b::after{content:"";position:absolute;left:-3px;right:-3px;top:46%;height:3px;background:var(--red);border-radius:2px;transform:rotate(-8deg) scaleX(0);transform-origin:left;transition:transform .5s .3s}
+.salto.vis .singolo b::after{transform:rotate(-8deg) scaleX(1)}
+.salto .pacchetto{background:var(--red);color:#fff;transform:scale(.9);opacity:.4;transition:transform .45s .8s,opacity .45s .8s}
+.salto.vis .pacchetto{transform:none;opacity:1}
+.salto .pacchetto b{font-family:var(--titolo);font-size:52px;line-height:1;display:block;padding-top:6px}
+.salto .pacchetto b i{font-style:normal;font-size:20px;margin-left:3px}
+.salto em{display:block;font-style:normal;font-size:12px;margin-top:2px}
+.salto .fr{display:flex;align-items:center;justify-content:center;color:var(--red);font-size:24px;font-weight:700}
+.risp{margin:12px 0 0;text-align:center;font-weight:600;font-size:16px}
+.risp b{color:var(--red)}
+
+/* vantaggi */
+.vant{display:grid;gap:10px}
+.vg{display:flex;gap:14px;align-items:flex-start;background:var(--card);border-top:4px solid var(--red);border-radius:4px 4px 14px 14px;padding:14px;
+  opacity:0;transform:translateX(-24px);transition:opacity .5s,transform .5s}
+.vg.vis{opacity:1;transform:none}
+.vg .ic{flex:none;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--titolo);font-weight:700;font-size:22px;padding-top:3px}
+.vg h3{margin:2px 0 4px;font-family:var(--titolo);font-size:25px;line-height:1;text-transform:uppercase}
+.vg p{margin:0;color:var(--mute);font-size:15px}
+.vg p strong{color:var(--ink)}
+
+/* cosa c'è dentro */
+.conto{background:var(--card);border-radius:16px;padding:6px 14px 14px}
+.conto .r{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.conto .r s{color:#8a8f98}
+.conto .r b{font-family:var(--titolo);font-size:24px;line-height:1;white-space:nowrap}
+.conto .r small{display:block;color:var(--mute);font-size:12.5px}
+.conto .r.tot{border-bottom:0;padding-top:12px}
+.conto .r.tot b{color:var(--red);font-size:32px}
+
+/* ordine */
+.card{background:var(--card);border-radius:16px;padding:6px 14px 14px}
+.ma{display:grid;grid-template-columns:88px 1fr auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ma img{width:60px;height:auto;display:block;margin:0 auto;transform:rotate(6deg);filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.ma h3,.riga h3{margin:0;font-family:var(--titolo);font-size:24px;line-height:1;text-transform:uppercase;padding-top:3px}
+.ma .c,.riga .c{font-size:13px;font-weight:600;color:var(--mute);letter-spacing:.3px}
+.ma .uno{font-family:var(--titolo);font-size:24px;padding:0 12px}
+.riga{display:grid;grid-template-columns:88px 1fr auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.riga img{width:88px;height:auto;display:block}
+.qta{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px}
+.qta button{width:38px;height:46px;border:0;background:none;color:var(--ink);font-size:22px}
+.qta button:disabled{opacity:.3}
+.qta span{width:34px;text-align:center;font-family:var(--titolo);font-size:26px;padding-top:5px}
+.riga.on .qta{border-color:var(--red)}
+.barra{margin-top:14px;height:12px;border-radius:6px;background:#dcdfe4;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:var(--red);border-radius:6px;transition:width .35s,background .35s}
+.barra.ok i{background:var(--ok)}
+.stato{margin-top:8px;font-size:14px;font-weight:600}
+.stato.ok{color:var(--ok)}
+.veloci{display:flex;gap:8px;margin-top:12px}
+.veloci button{flex:1 1 0;white-space:nowrap;font:inherit;font-weight:600;font-size:14px;border-radius:12px;padding:11px 4px;border:1px dashed #b9bdc4;background:#fff;color:var(--ink)}
+.totale{margin-top:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.totale span{font-size:13px;color:var(--mute);line-height:1.3}
+.totale b{font-family:var(--titolo);font-size:40px;line-height:1;white-space:nowrap;color:var(--red)}
+.totale b i{font-style:normal;font-family:var(--testo);font-size:13px;color:var(--mute);margin-left:4px}
+label.f{display:block;font-size:13px;color:var(--mute);margin:16px 0 6px;text-transform:uppercase;letter-spacing:1px}
+input[type=text]{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+.nota{font-size:13px;color:var(--mute);margin-top:8px}
+.salta{animation:salta .45s}
+@keyframes salta{30%{transform:scale(1.03)}60%{transform:scale(.99)}}
+
+/* da sapere e rimandi */
+.sapere{margin:0;padding-left:20px;font-size:15px;color:#2b2e33}
+.sapere li{margin-bottom:6px}
+.rim{display:grid;gap:8px;margin-top:12px}
+.rim a{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--ink);color:#fff;text-decoration:none;border-radius:14px;padding:13px 14px;font-size:15px}
+
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:14px;padding:15px 10px;font-weight:600}
+.btn.b2b{background:var(--ink);color:#fff}
+footer{padding:26px 16px 10px;text-align:center;color:var(--mute);font-size:13px}
+footer img{width:150px;display:block;margin:0 auto 10px}
+footer b{color:var(--ink)}
+
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.96) 30%)}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;max-width:508px;margin:0 auto;
+  background:var(--verde);color:#062e16;text-decoration:none;font-weight:800;font-size:18px;border-radius:16px;padding:16px;animation:pulsa 2.4s infinite}
+.cta a svg{width:24px;height:24px;fill:currentColor;flex:none}
+@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}60%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .salto .pacchetto,.vg{transform:none;opacity:1}
+  .salto .singolo b::after{transform:rotate(-8deg)}
+}
+.unico .dx s{font-family:var(--titolo);font-size:22px;opacity:.9;text-decoration-color:#fff;text-decoration-thickness:2px}
+.tsimg{width:100%;height:auto;display:block;margin:-6px auto 0;max-width:420px;filter:drop-shadow(0 14px 16px rgba(0,0,0,.25))}
+.funz{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.funz div{background:var(--card);border-left:4px solid var(--red);border-radius:4px 12px 12px 4px;padding:10px 12px;font-family:var(--titolo);font-size:20px;line-height:1.05;text-transform:uppercase}
+.funz div:last-child{grid-column:1/-1;background:var(--ink);color:var(--oro);border-left-color:var(--oro);text-align:center;font-size:22px;padding:12px}
+.scelta{display:grid;gap:8px;margin-top:4px}
+.scelta label{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.scelta input{width:20px;height:20px;accent-color:var(--red)}
+.scelta b{font-family:var(--titolo);font-size:22px;white-space:nowrap}
+.scelta small{display:block;color:var(--mute);font-size:12.5px}
+
+/* spiegami a voce */
+.spv{padding:16px 16px 0}
+.spv button{width:100%;display:flex;align-items:center;gap:12px;font:inherit;border:0;border-radius:16px;padding:12px 14px;background:#14161a;color:#fff;text-align:left;cursor:pointer}
+.spv .spv-ic{flex:0 0 44px;height:44px;border-radius:50%;background:#da2128;display:flex;align-items:center;justify-content:center}
+.spv .spv-ic svg{width:20px;height:20px;fill:#fff}
+.spv .spv-tx{flex:1;min-width:0}
+.spv .spv-tx b{display:block;font-family:"DIN Condensed","Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;font-weight:700;font-size:24px;line-height:1;text-transform:uppercase;letter-spacing:.5px;padding-top:3px;color:#fff}
+.spv .spv-tx small{display:block;font-size:12px;opacity:.75;margin-top:2px;color:#fff}
+.spv .spv-pr{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.2);margin-top:7px;overflow:hidden}
+.spv .spv-pr i{display:block;height:100%;width:0;background:#da2128}
+.spv button.spv-va .spv-ic{animation:spvPulsa 1.2s infinite}
+@keyframes spvPulsa{50%{box-shadow:0 0 0 7px rgba(218,33,40,.25)}}
+.spv-richiamo{animation:spvRichiamo .7s 4}
+@keyframes spvRichiamo{50%{transform:scale(1.05)}}
+
+/* promo multigrip */
+.sub a{color:var(--red);font-weight:600}
+.fasce{display:grid;gap:6px}
+.fasce .li{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline;background:var(--card);border-radius:12px;padding:10px 14px;border:2px solid transparent;transition:border-color .3s,background .3s}
+.fasce .li span{font-weight:600}
+.fasce .li s{color:#8a8f98;text-decoration-color:var(--red)}
+.fasce .li b{font-family:var(--titolo);font-size:28px;line-height:1;color:var(--red);padding-top:4px}
+.fasce .li.on{border-color:var(--red);background:#fff1f1}
+.espo{display:grid;gap:10px}
+.espo .ex{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;background:var(--card);border-top:4px solid var(--red);border-radius:4px 4px 14px 14px;padding:12px}
+.espo img{width:84px;height:auto;max-height:150px;object-fit:contain;border-radius:8px}
+.espo h3{margin:0;font-family:var(--titolo);font-size:24px;line-height:1;text-transform:uppercase;padding-top:3px}
+.espo p{margin:4px 0 6px;color:var(--mute);font-size:14px}
+.espo b{font-family:var(--titolo);font-size:28px;color:var(--red)}
+.espo b s{font-size:18px;color:#8a8f98;margin-left:6px}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding-top:8px}
+.tg .t{display:flex;justify-content:space-between;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 6px 6px 10px}
+.tg .t.on{border-color:var(--red)}
+.tg .t b{display:block;font-family:var(--titolo);font-size:24px;line-height:1;padding-top:3px}
+.tg .t small{display:block;font-size:10.5px;color:var(--mute)}
+.tg .qta{border:0}
+.tg .qta button{width:26px;height:40px;padding:0}
+.tg .qta{flex:none}
+.tg .t > span{min-width:0}
+.tg .qta span{width:28px;font-size:22px}
+.scelte{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.scelte button{font:inherit;font-weight:600;font-size:14px;line-height:1.2;border-radius:12px;padding:10px 4px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.scelte button small{display:block;font-weight:500;font-size:11.5px;color:var(--mute)}
+.scelte button.on{border:2px solid var(--red);background:#fff1f1}
+
+/* super promo npk */
+.sub a{color:var(--red);font-weight:600}
+.pk{display:grid;gap:12px}
+.pc{position:relative;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;transition:border-color .3s,background .3s}
+.pc.on{border-color:var(--red);background:#fff8f8}
+.pc .nr{position:absolute;left:14px;top:-12px;background:var(--red);color:#fff;font-family:var(--titolo);font-size:20px;line-height:1;padding:7px 14px 4px;border-radius:8px;transform:skewX(-8deg)}
+.pc img{display:block;width:100%;height:auto;max-width:330px;margin:6px auto 4px}
+.pc h3{margin:0;font-family:var(--titolo);font-size:26px;line-height:1.05;text-transform:uppercase;padding-top:3px}
+.pc h3 b{color:var(--red);font-size:34px}
+.pc p{margin:4px 0 8px;color:var(--mute);font-size:14px}
+.pc .pr{display:flex;align-items:baseline;gap:8px}
+.pc .pr b{font-family:var(--titolo);font-size:46px;line-height:1;color:var(--red);padding-top:5px}
+.pc .pr small{font-weight:600;color:var(--mute)}
+.pc .sc{margin-top:10px}
+.pc .si{width:100%;font:inherit;font-weight:700;font-size:16px;border:0;border-radius:12px;padding:13px;background:var(--ink);color:#fff}
+.pc .sc .qta{display:flex;justify-content:center;align-items:center;gap:10px}
+.pc .sc .qta span{min-width:140px;white-space:nowrap;text-align:center;font-family:var(--titolo);font-size:22px;padding-top:3px}
+.linea{margin-bottom:12px}
+.linea .tl{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.linea .tl b{font-family:var(--titolo);font-size:22px;text-transform:uppercase;padding-top:3px}
+.linea .cont{font-family:var(--titolo);font-size:26px;color:var(--red);padding-top:3px}
+.linea .cont.ok{color:var(--ok)}
+.linea .barra{margin:8px 0 4px}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding-top:8px}
+.tg .t{display:flex;justify-content:space-between;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 6px 6px 10px}
+.tg .t.on{border-color:var(--red)}
+.tg .t b{display:block;white-space:nowrap;font-family:var(--titolo);font-size:22px;line-height:1;padding-top:3px}
+.tg .t small{display:block;font-size:10.5px;color:var(--mute)}
+.tg .t > span{min-width:0}
+.tg .qta{border:0;flex:none;display:flex;align-items:center}
+.tg .qta button{width:26px;height:40px;padding:0}
+.tg .qta input{width:38px;height:34px;border:1px solid var(--line);border-radius:8px;text-align:center;font-family:var(--titolo);font-size:22px;padding:3px 0 0;margin:0;background:#fff;color:var(--ink)}
+.linea .az{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:14px}
+.linea .azz{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 10px;color:var(--mute)}
+.linea .msg{font-weight:600}
+.nessuno{margin:0;color:var(--mute)}
+.riep{margin-top:4px}
+</style>
+</head>
+<body>
+<a class="timer" id="timer" href="#secOrdine">
+  <small id="timerTesto">Super Promo NPK: dal 7 al 16 dicembre</small>
+  <div class="cifre" id="cifre"><span><b id="gg">0</b><i>g</i></span><span><b id="hh">00</b><i>h</i></span><span><b id="mm">00</b><i>m</i></span><span><b id="ss">00</b><i>s</i></span></div>
+</a>
+<div class="wrap">
+
+<div class="hero">
+  <img src="locandina.jpg?v=1" alt="NPK No Problem Kit, Super Promo del mese fino al 16 dicembre 2026. Scegli il pacchetto più adatto a te. Pacchetto 1: 50 calze NoProblemKit Multigrip Light 2.0 Snow Socks più 1 espositore da banco in omaggio a soli 550 euro IVA esclusa. Pacchetto 2: 38 calze NoProblemKit Multigrip Re-Grip Snow Socks più 1 espositore da banco in omaggio a soli 550 euro IVA esclusa. Taglie a propria scelta" width="1414" height="2000">
+</div>
+
+<section>
+  <div class="unico" id="salto">
+    <div class="sx"><small>Super Promo del mese · NPK</small><p>Calze da neve<br>+ espositore omaggio</p></div>
+    <div class="dx"><b>550 €</b><em>a pacchetto, IVA esclusa</em></div>
+  </div>
+</section>
+
+<section>
+  <h2>Scegli il <em>pacchetto</em></h2>
+  <p class="sub">Puoi prenderne uno, tutti e due o più di uno. Le taglie le scegli tu.</p>
+  <div class="pk" id="pacchetti"></div>
+</section>
+
+<section id="secOrdine">
+  <h2>Le tue <em>taglie</em></h2>
+  <p class="sub">Distribuisci i pezzi tra le taglie fino a completare il pacchetto. <a href="../calze-neve/">Non sai la taglia? Cercala per misura</a></p>
+  <div id="righe"></div>
+  <div class="card" id="vuoto"><p class="nessuno">Scegli prima un pacchetto qui sopra: poi metti i pezzi per ogni taglia.</p></div>
+  <div class="card riep">
+    <div class="stato" id="stato"></div>
+    <div class="totale"><span id="totTesto">Totale, netto<br>IVA esclusa</span><b id="tot">0,00 €<i>IVA esclusa</i></b></div>
+    <label class="f" for="officina">Officina</label>
+    <input type="text" id="officina" placeholder="Nome dell'officina" autocomplete="organization">
+  </div>
+  <ul class="sapere" style="margin-top:16px">
+    <li>550,00 € a pacchetto, netto IVA esclusa, con 1 espositore da banco in omaggio per ogni pacchetto.</li>
+    <li>Pacchetto 1: 50 pezzi Multigrip Light 2.0. Pacchetto 2: 38 pezzi Multigrip Re-Grip. Taglie a scelta, anche miste.</li>
+    <li>Promo valida dal 7 al 16 dicembre 2026. Ordini anche dal portale B2B MAK.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="btns">
+    <a class="btn" href="tel:+393490717481">📞 Chiamami</a>
+    <a class="btn b2b" href="https://b2bshop.makwheels.it/" target="_blank" rel="noopener">🛒 Portale B2B</a>
+  </div>
+</section>
+
+<footer><img src="logo-npk.svg" alt="NPK"><b>Oscar Padova</b> · Agente MAK · 349 071 7481<br>Super Promo NPK del mese, dal 7 al 16 dicembre 2026, dalla locandina NPK. Prezzi netti, IVA esclusa.</footer>
+</div>
+
+<div class="cta"><a id="wa" href="#" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+  <span id="waTesto">Voglio la Super Promo NPK: scrivimi</span></a></div>
+
+<script>
+/* Fonte: locandina NPK «Super Promo del mese» (foto inviata da Matteo il 2026-12-04), validità decisa da Matteo: 7–16 dicembre 2026.
+   Pacchetto 1: 50 Multigrip Light 2.0 + espositore da banco omaggio, 550 € IVA esclusa. Pacchetto 2: 38 Multigrip Re-Grip + espositore da banco omaggio, 550 € IVA esclusa.
+   Codici: Light 73000SSL0x, Re-Grip 73000SSE0x (x = taglia 1–9), come in calze-neve/dati.js. */
+const PROMO = {telefono: "393490717481", inizio: new Date("2026-12-07T00:00:00+01:00"), fine: new Date("2026-12-16T23:59:59+01:00")};
+const PACCHETTI = [
+  {id: "light", num: 1, nome: "Multigrip Light 2.0", pz: 50, prezzo: 550, foto: "pacchetto-light.jpg", codice: t => "73000SSL0" + t},
+  {id: "regrip", num: 2, nome: "Multigrip Re-Grip", pz: 38, prezzo: 550, foto: "pacchetto-regrip.jpg", codice: t => "73000SSE0" + t},
+];
+const TAGLIE = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+document.addEventListener("DOMContentLoaded", () => {
+  const $ = id => document.getElementById(id);
+  const euro = n => n.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
+  const quanti = PACCHETTI.map(() => 0);
+  const qta = PACCHETTI.map(() => TAGLIE.map(() => 0));
+  let fase = "";
+
+  $("pacchetti").innerHTML = PACCHETTI.map((p, i) => `<div class="pc" data-i="${i}">
+    <span class="nr">PACCHETTO ${p.num}</span>
+    <img src="${p.foto}" alt="${p.pz} calze NPK ${p.nome} con espositore da banco" width="567" height="540">
+    <h3><b>${p.pz}</b> calze ${p.nome}</h3>
+    <p>+ 1 espositore da banco in omaggio · ${euro(p.prezzo / p.pz)} a calza</p>
+    <div class="pr"><b>${euro(p.prezzo)}</b><small>IVA esclusa</small></div>
+    <div class="sc"><button type="button" class="si">Scegli il pacchetto ${p.num}</button>
+      <div class="qta" hidden><button type="button" data-d="-1" aria-label="Togli un pacchetto">−</button><span>0</span><button type="button" data-d="1" aria-label="Aggiungi un pacchetto">+</button></div></div>
+  </div>`).join("");
+
+  $("righe").innerHTML = PACCHETTI.map((p, i) => `<div class="card linea" data-i="${i}" hidden>
+    <div class="tl"><b>Pacchetto ${p.num} · ${p.nome}</b><span class="cont">0/${p.pz}</span></div>
+    <div class="barra"><i></i></div>
+    <div class="tg">${TAGLIE.map((t, j) => `<div class="t" data-j="${j}"><span><b>Tg ${t}</b><small>${p.codice(t)}</small></span>
+      <div class="qta"><button type="button" data-d="-1" aria-label="Togli">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="0" aria-label="Pezzi taglia ${t}"><button type="button" data-d="1" aria-label="Aggiungi">+</button></div></div>`).join("")}</div>
+    <div class="az"><button type="button" class="azz">Azzera le taglie</button><span class="msg"></span></div>
+  </div>`).join("");
+
+  function tick() {
+    const ora = new Date();
+    if (ora > PROMO.fine) {
+      if (fase !== "finita") { fase = "finita"; aggiorna(); }
+      $("timer").classList.add("finita");
+      $("timerTesto").textContent = "Super Promo terminata";
+      $("cifre").textContent = "Chiedimi le offerte attive";
+      $("cifre").style.fontSize = "20px";
+      return;
+    }
+    const prima = ora < PROMO.inizio, f = prima ? "prima" : "attiva";
+    if (f !== fase) { fase = f; aggiorna(); }
+    $("timerTesto").textContent = prima ? "Super Promo NPK: parte lunedì 7 dicembre tra" : "Super Promo NPK: finisce mercoledì 16 dicembre tra";
+    const sec = Math.floor(((prima ? PROMO.inizio : PROMO.fine) - ora) / 1000);
+    $("gg").textContent = Math.floor(sec / 86400);
+    $("hh").textContent = String(Math.floor(sec % 86400 / 3600)).padStart(2, "0");
+    $("mm").textContent = String(Math.floor(sec % 3600 / 60)).padStart(2, "0");
+    $("ss").textContent = String(sec % 60).padStart(2, "0");
+    setTimeout(tick, 1000);
+  }
+
+  const somma = i => qta[i].reduce((s, x) => s + x, 0);
+  const obiettivo = i => quanti[i] * PACCHETTI[i].pz;
+
+  function aggiorna() {
+    let tutto = true, scelti = 0, tot = 0;
+    PACCHETTI.forEach((p, i) => {
+      const c = document.querySelector(`.pc[data-i="${i}"]`), r = document.querySelector(`.linea[data-i="${i}"]`);
+      const n = quanti[i], s = somma(i), ob = obiettivo(i);
+      c.classList.toggle("on", n > 0);
+      c.querySelector(".si").hidden = n > 0;
+      c.querySelector(".qta").hidden = n === 0;
+      c.querySelector(".qta span").textContent = n + (n === 1 ? " pacchetto" : " pacchetti");
+      r.hidden = n === 0;
+      r.querySelector(".tl b").textContent = `Pacchetto ${p.num} · ${p.nome}` + (n > 1 ? ` × ${n}` : "");
+      r.querySelector(".cont").textContent = `${s}/${ob}`;
+      r.querySelector(".cont").classList.toggle("ok", n > 0 && s === ob);
+      r.querySelector(".barra i").style.width = (ob ? Math.min(100, s / ob * 100) : 0) + "%";
+      r.querySelector(".barra").classList.toggle("ok", n > 0 && s === ob);
+      r.querySelectorAll(".t").forEach((t, j) => {
+        const inp = t.querySelector("input"); if (document.activeElement !== inp) inp.value = qta[i][j];
+        t.classList.toggle("on", qta[i][j] > 0);
+        t.querySelector('[data-d="-1"]').disabled = qta[i][j] === 0;
+        t.querySelector('[data-d="1"]').disabled = s >= ob;
+      });
+      r.querySelector(".msg").textContent = !n ? "" : s < ob ? `Mancano ${ob - s} pezzi` : s > ob ? `${s - ob} pezzi di troppo` : "Pacchetto completo ✓";
+      if (n) { scelti += n; tot += n * p.prezzo; if (s !== ob) tutto = false; }
+    });
+    $("vuoto").hidden = scelti > 0;
+    const pronto = scelti > 0 && tutto;
+    $("stato").classList.toggle("ok", pronto);
+    $("stato").textContent = !scelti ? "Nessun pacchetto scelto." : pronto ? `${scelti} pacchett${scelti > 1 ? "i" : "o"} complet${scelti > 1 ? "i" : "o"}, con ${scelti} espositor${scelti > 1 ? "i" : "e"} da banco omaggio` : "Completa le taglie per mandare l'ordine.";
+    $("tot").firstChild.textContent = euro(tot) + " ";
+    messaggio(scelti, pronto, tot);
+  }
+
+  function messaggio(scelti, pronto, tot) {
+    const off = $("officina").value.trim(), finita = fase === "finita";
+    let testo;
+    if (!scelti) {
+      testo = "Ciao Oscar, " + (finita ? "ho visto la pagina della Super Promo NPK delle calze da neve." : "ho visto la *Super Promo NPK del mese* (7–16 dicembre): calze Multigrip Light 2.0 o Re-Grip + espositore da banco omaggio a 550 €.") + " Vorrei qualche informazione.";
+      if (off) testo += "\n\nOfficina: " + off;
+    } else {
+      testo = "Ciao Oscar, vorrei la *Super Promo NPK del mese* (7–16 dicembre)" + (fase === "prima" ? ", dal 7 dicembre" : "") + ":\n";
+      PACCHETTI.forEach((p, i) => {
+        if (!quanti[i]) return;
+        testo += "\n*Pacchetto " + p.num + " · " + p.pz + " calze " + p.nome + "*" + (quanti[i] > 1 ? " × " + quanti[i] : "") + " + " + quanti[i] + " espositore da banco omaggio\n";
+        TAGLIE.forEach((t, j) => { if (qta[i][j]) testo += "• " + p.codice(t) + " taglia " + t + ": " + qta[i][j] + " pz\n"; });
+        const s = somma(i), ob = obiettivo(i);
+        if (s !== ob) testo += "(taglie da completare: " + s + "/" + ob + " pz)\n";
+      });
+      testo += "\nTotale " + euro(tot) + " netto IVA esclusa\n\nOfficina: " + off;
+    }
+    $("wa").href = "https://wa.me/" + PROMO.telefono + "?text=" + encodeURIComponent(testo);
+    $("waTesto").textContent = !scelti ? "Voglio la Super Promo NPK: scrivimi" : !pronto ? "Completa le taglie e ordina" : (off ? "Manda l'ordine su WhatsApp" : "Scrivi l'officina e ordina");
+  }
+
+  document.querySelectorAll(".pc").forEach(c => {
+    const i = Number(c.dataset.i);
+    c.querySelector(".si").addEventListener("click", () => { quanti[i] = 1; aggiorna(); document.querySelector(`.linea[data-i="${i}"]`).scrollIntoView({behavior: "smooth", block: "start"}); });
+    c.querySelectorAll(".qta button").forEach(b => b.addEventListener("click", () => {
+      quanti[i] = Math.max(0, quanti[i] + Number(b.dataset.d));
+      if (!quanti[i]) qta[i].fill(0);
+      aggiorna();
+    }));
+  });
+  document.querySelectorAll(".linea").forEach(r => {
+    const i = Number(r.dataset.i);
+    r.querySelectorAll(".t").forEach((t, j) => t.querySelectorAll(".qta button").forEach(b => b.addEventListener("click", () => {
+      qta[i][j] = Math.max(0, qta[i][j] + Number(b.dataset.d)); aggiorna();
+    })));
+    r.querySelectorAll(".t input").forEach((inp, j) => {
+      inp.addEventListener("input", () => { qta[i][j] = Math.min(999, parseInt(inp.value.replace(/\D/g, ""), 10) || 0); aggiorna(); });
+      inp.addEventListener("focus", () => inp.select());
+      inp.addEventListener("blur", () => { inp.value = qta[i][j]; });
+    });
+    r.querySelector(".azz").addEventListener("click", () => { qta[i].fill(0); aggiorna(); });
+  });
+  $("officina").addEventListener("input", aggiorna);
+
+  if ("IntersectionObserver" in window) {
+    const a = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { $("salto").classList.add("vis"); a.disconnect(); } }), {threshold: .4});
+    a.observe($("salto"));
+  } else $("salto").classList.add("vis");
+  $("timer").addEventListener("click", e => { e.preventDefault(); $("secOrdine").scrollIntoView({behavior: "smooth", block: "start"}); });
+
+  tick();
+  aggiorna();
+});
+</script>
+</body>
+</html>
