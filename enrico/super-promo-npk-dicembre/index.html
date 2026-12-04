@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Super Promo NPK del mese</title>
-<meta name="description" content="Super Promo NPK del mese dal 7 al 16 dicembre 2026: pacchetto 1 con 50 calze da neve Multigrip Light 2.0 e pacchetto 2 con 38 calze Multigrip Re-Grip, ciascuno con un espositore da banco in omaggio a 550 euro IVA esclusa. Taglie a scelta. Mandami l'ordine su WhatsApp.">
+<meta name="description" content="Super Promo NPK del mese dal 7 al 16 dicembre 2026: pacchetto 1 con 50 paia di calze da neve Multigrip Light 2.0 e pacchetto 2 con 38 paia di calze Multigrip Re-Grip, ciascuno con un espositore da banco in omaggio a 550 euro IVA esclusa. Taglie a scelta. Mandami l'ordine su WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Super Promo NPK del mese · calze da neve + espositore omaggio a 550 € IVA esclusa">
-<meta property="og:description" content="Dal 7 al 16 dicembre: 50 calze Multigrip Light 2.0 oppure 38 calze Multigrip Re-Grip, con espositore da banco in omaggio, a 550 € IVA esclusa. Taglie a scelta: il cliente sceglie pacchetto e taglie e ti manda l&#x27;ordine su WhatsApp.">
+<meta property="og:description" content="Dal 7 al 16 dicembre: 50 paia di calze Multigrip Light 2.0 oppure 38 paia di Multigrip Re-Grip, con espositore da banco in omaggio, a 550 € IVA esclusa. Taglie a scelta: il cliente sceglie pacchetto e taglie e ti manda l&#x27;ordine su WhatsApp.">
 <meta property="og:image" content="https://makwheels.github.io/workspace-interattivo-mak/enrico/super-promo-npk-dicembre/anteprima.jpg?v=1">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -285,9 +285,9 @@ footer b{color:var(--ink)}
 
 <section id="secOrdine">
   <h2>Le tue <em>taglie</em></h2>
-  <p class="sub">Distribuisci i pezzi tra le taglie fino a completare il pacchetto. <a href="../calze-neve/">Non sai la taglia? Cercala per misura</a></p>
+  <p class="sub">Distribuisci le paia tra le taglie fino a completare il pacchetto. <a href="../calze-neve/">Non sai la taglia? Cercala per misura</a></p>
   <div id="righe"></div>
-  <div class="card" id="vuoto"><p class="nessuno">Scegli prima un pacchetto qui sopra: poi metti i pezzi per ogni taglia.</p></div>
+  <div class="card" id="vuoto"><p class="nessuno">Scegli prima un pacchetto qui sopra: poi metti le paia per ogni taglia.</p></div>
   <div class="card riep">
     <div class="stato" id="stato"></div>
     <div class="totale"><span id="totTesto">Totale, netto<br>IVA esclusa</span><b id="tot">0,00 €<i>IVA esclusa</i></b></div>
@@ -296,7 +296,7 @@ footer b{color:var(--ink)}
   </div>
   <ul class="sapere" style="margin-top:16px">
     <li>550,00 € a pacchetto, netto IVA esclusa, con 1 espositore da banco in omaggio per ogni pacchetto.</li>
-    <li>Pacchetto 1: 50 pezzi Multigrip Light 2.0. Pacchetto 2: 38 pezzi Multigrip Re-Grip. Taglie a scelta, anche miste.</li>
+    <li>Pacchetto 1: 50 paia Multigrip Light 2.0. Pacchetto 2: 38 paia Multigrip Re-Grip. Taglie a scelta, anche miste.</li>
     <li>Promo valida dal 7 al 16 dicembre 2026. Ordini anche dal portale B2B MAK.</li>
   </ul>
 </section>
@@ -335,9 +335,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   $("pacchetti").innerHTML = PACCHETTI.map((p, i) => `<div class="pc" data-i="${i}">
     <span class="nr">PACCHETTO ${p.num}</span>
-    <img src="${p.foto}" alt="${p.pz} calze NPK ${p.nome} con espositore da banco" width="567" height="540">
-    <h3><b>${p.pz}</b> calze ${p.nome}</h3>
-    <p>+ 1 espositore da banco in omaggio · ${euro(p.prezzo / p.pz)} a calza</p>
+    <img src="${p.foto}" alt="${p.pz} paia di calze NPK ${p.nome} con espositore da banco" width="567" height="540">
+    <h3><b>${p.pz}</b> paia ${p.nome}</h3>
+    <p>+ 1 espositore da banco in omaggio · ${euro(p.prezzo / p.pz)} al paio</p>
     <div class="pr"><b>${euro(p.prezzo)}</b><small>IVA esclusa</small></div>
     <div class="sc"><button type="button" class="si">Scegli il pacchetto ${p.num}</button>
       <div class="qta" hidden><button type="button" data-d="-1" aria-label="Togli un pacchetto">−</button><span>0</span><button type="button" data-d="1" aria-label="Aggiungi un pacchetto">+</button></div></div>
@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
     <div class="tl"><b>Pacchetto ${p.num} · ${p.nome}</b><span class="cont">0/${p.pz}</span></div>
     <div class="barra"><i></i></div>
     <div class="tg">${TAGLIE.map((t, j) => `<div class="t" data-j="${j}"><span><b>Tg ${t}</b><small>${p.codice(t)}</small></span>
-      <div class="qta"><button type="button" data-d="-1" aria-label="Togli">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="0" aria-label="Pezzi taglia ${t}"><button type="button" data-d="1" aria-label="Aggiungi">+</button></div></div>`).join("")}</div>
+      <div class="qta"><button type="button" data-d="-1" aria-label="Togli">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="0" aria-label="Paia taglia ${t}"><button type="button" data-d="1" aria-label="Aggiungi">+</button></div></div>`).join("")}</div>
     <div class="az"><button type="button" class="azz">Azzera le taglie</button><span class="msg"></span></div>
   </div>`).join("");
 
@@ -396,7 +396,7 @@ document.addEventListener("DOMContentLoaded", () => {
         t.querySelector('[data-d="-1"]').disabled = qta[i][j] === 0;
         t.querySelector('[data-d="1"]').disabled = s >= ob;
       });
-      r.querySelector(".msg").textContent = !n ? "" : s < ob ? `Mancano ${ob - s} pezzi` : s > ob ? `${s - ob} pezzi di troppo` : "Pacchetto completo ✓";
+      r.querySelector(".msg").textContent = !n ? "" : s < ob ? `Mancano ${ob - s} paia` : s > ob ? `${s - ob} paia di troppo` : "Pacchetto completo ✓";
       if (n) { scelti += n; tot += n * p.prezzo; if (s !== ob) tutto = false; }
     });
     $("vuoto").hidden = scelti > 0;
@@ -411,16 +411,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const off = $("officina").value.trim(), finita = fase === "finita";
     let testo;
     if (!scelti) {
-      testo = "Ciao Enrico, " + (finita ? "ho visto la pagina della Super Promo NPK delle calze da neve." : "ho visto la *Super Promo NPK del mese* (7–16 dicembre): calze Multigrip Light 2.0 o Re-Grip + espositore da banco omaggio a 550 €.") + " Vorrei qualche informazione.";
+      testo = "Ciao Enrico, " + (finita ? "ho visto la pagina della Super Promo NPK delle calze da neve." : "ho visto la *Super Promo NPK del mese* (7–16 dicembre): calze Multigrip Light 2.0 (50 paia) o Re-Grip (38 paia) + espositore da banco omaggio a 550 €.") + " Vorrei qualche informazione.";
       if (off) testo += "\n\nOfficina: " + off;
     } else {
       testo = "Ciao Enrico, vorrei la *Super Promo NPK del mese* (7–16 dicembre)" + (fase === "prima" ? ", dal 7 dicembre" : "") + ":\n";
       PACCHETTI.forEach((p, i) => {
         if (!quanti[i]) return;
-        testo += "\n*Pacchetto " + p.num + " · " + p.pz + " calze " + p.nome + "*" + (quanti[i] > 1 ? " × " + quanti[i] : "") + " + " + quanti[i] + " espositore da banco omaggio\n";
-        TAGLIE.forEach((t, j) => { if (qta[i][j]) testo += "• " + p.codice(t) + " taglia " + t + ": " + qta[i][j] + " pz\n"; });
+        testo += "\n*Pacchetto " + p.num + " · " + p.pz + " paia " + p.nome + "*" + (quanti[i] > 1 ? " × " + quanti[i] : "") + " + " + quanti[i] + " espositore da banco omaggio\n";
+        TAGLIE.forEach((t, j) => { if (qta[i][j]) testo += "• " + p.codice(t) + " taglia " + t + ": " + qta[i][j] + " paia\n"; });
         const s = somma(i), ob = obiettivo(i);
-        if (s !== ob) testo += "(taglie da completare: " + s + "/" + ob + " pz)\n";
+        if (s !== ob) testo += "(taglie da completare: " + s + "/" + ob + " paia)\n";
       });
       testo += "\nTotale " + euro(tot) + " netto IVA esclusa\n\nOfficina: " + off;
     }
