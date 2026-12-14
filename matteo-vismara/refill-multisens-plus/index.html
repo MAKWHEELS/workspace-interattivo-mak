@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refill MATE MULTIsens+</title>
+<meta name="description" content="Sensori TPMS universali MULTIsens+ (Rubber, Metal Silver, Metal Black): Refill 12, 20, 50 e 100 da 16,50 a 14,67 € cad. IVA esclusa. Scegli pacchetto e valvole e ordina su WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Refill MATE MULTIsens+ · da 14,67 € cad. IVA esclusa">
+<meta property="og:description" content="Sensori TPMS universali MULTIsens+ (Rubber, Metal Silver, Metal Black): Refill 12, 20, 50 e 100 da 16,50 a 14,67 € cad. IVA esclusa. Scegli pacchetto e valvole e ordina su WhatsApp.">
+<meta property="og:image" content="https://makwheels.github.io/workspace-interattivo-mak/matteo-vismara/refill-multisens-plus/anteprima.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://makwheels.github.io/workspace-interattivo-mak/matteo-vismara/refill-multisens-plus/">
+<meta name="theme-color" content="#da2128">
+<link rel="apple-touch-icon" href="icona.png">
+<style>
+:root{
+  --red:#da2128; --ink:#14161a; --mute:#5d626b; --card:#f3f4f6; --line:#e2e4e8; --bg:#fff; --verde:#25d366; --ok:#14833b;
+  --titolo:"DIN Condensed","Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;
+  --testo:"Avenir Next",-apple-system,system-ui,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--testo);font-size:16px;line-height:1.4}
+body{padding-top:calc(56px + env(safe-area-inset-top));padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.wrap{max-width:540px;margin:0 auto;overflow:hidden}
+h2{font-family:var(--titolo);font-weight:700;font-size:32px;letter-spacing:.5px;margin:0 0 4px;text-transform:uppercase;line-height:1}
+h2 em{font-style:normal;color:var(--red)}
+.sub{color:var(--mute);margin:0 0 16px;font-size:15px}
+.sub a{color:var(--red);font-weight:600}
+section{padding:28px 16px 6px}
+
+.hero{position:relative;overflow:hidden;line-height:0}
+.hero img{width:100%;height:auto;display:block}
+.hero::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:riflesso 5s 1s infinite}
+@keyframes riflesso{0%{left:-60%}35%,100%{left:130%}}
+
+.avviso{position:fixed;top:0;left:0;right:0;z-index:25;display:flex;align-items:center;justify-content:center;gap:10px;
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;line-height:1.3;
+  box-shadow:0 4px 16px rgba(0,0,0,.25);transition:transform .35s}
+.avviso span{max-width:470px}
+.avviso i{flex:none;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;animation:giu 1.6s infinite}
+@keyframes giu{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.avviso.via{transform:translateY(-110%)}
+#secPacchetti,#secOrdine{scroll-margin-top:10px}
+
+/* pacchetti */
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pc{position:relative;display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 12px 11px;cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
+.pc small{display:block;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mute);font-weight:600}
+.pc h3{margin:3px 0 0;font-family:var(--titolo);font-size:24px;line-height:1;text-transform:uppercase;padding-top:3px}
+.pc .x{display:block;font-size:12.5px;color:var(--mute);margin-top:3px;min-height:17px}
+.pc .x b{color:var(--red)}
+.pc .pr{display:block;margin-top:8px;font-family:var(--titolo);font-size:34px;line-height:1;padding-top:4px;color:var(--ink)}
+.pc .pr i{font-style:normal;font-size:16px;margin-left:2px}
+.pc .tt{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.pc .top{position:absolute;right:-2px;top:-11px;background:var(--red);color:#fff;font-family:var(--titolo);font-size:15px;line-height:1;padding:5px 8px 3px;border-radius:7px}
+.pc.on{border-color:var(--red);background:#fff6f6;transform:scale(1.02)}
+.pc.on .pr{color:var(--red)}
+.pc.on::after{content:"✓";position:absolute;right:10px;bottom:10px;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.molt{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;background:var(--card);border-radius:14px;padding:10px 12px}
+.molt span{font-size:14px;color:var(--mute)}
+.molt b{color:var(--ink)}
+
+/* righe sensori */
+.card{background:var(--card);border-radius:16px;padding:6px 14px 14px}
+.riga{display:grid;grid-template-columns:76px 1fr auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.riga img{width:76px;height:76px;object-fit:contain;display:block}
+.riga h3{margin:0;font-family:var(--titolo);font-size:24px;line-height:1;text-transform:uppercase;padding-top:3px}
+.riga .c{font-size:13px;font-weight:600;color:var(--mute);letter-spacing:.3px}
+.riga small{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.qta{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px}
+.qta button{width:38px;height:46px;border:0;background:none;color:var(--ink);font-size:22px}
+.qta button:disabled{opacity:.3}
+.qta input{width:44px;height:46px;border:0;background:none;color:var(--ink);text-align:center;font-family:var(--titolo);font-size:26px;padding:5px 0 0;-moz-appearance:textfield}
+.qta input::-webkit-outer-spin-button,.qta input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.riga.on .qta{border-color:var(--red)}
+.fisso{font-family:var(--titolo);font-size:26px;padding:0 12px}
+.veloci{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.veloci button{flex:1 1 0;white-space:nowrap;font:inherit;font-weight:600;font-size:13.5px;border-radius:12px;padding:11px 6px;border:1px dashed #b9bdc4;background:#fff;color:var(--ink)}
+.barra{margin-top:14px;height:12px;border-radius:6px;background:#dcdfe4;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:var(--red);border-radius:6px;transition:width .35s,background .35s}
+.barra.ok i{background:var(--ok)}
+.stato{margin-top:8px;font-size:14px;font-weight:600}
+.stato.ok{color:var(--ok)}
+.totale{margin-top:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.totale span{font-size:13px;color:var(--mute);line-height:1.3}
+.totale b{font-family:var(--titolo);font-size:36px;line-height:1;white-space:nowrap}
+label.f{display:block;font-size:13px;color:var(--mute);margin:16px 0 6px;text-transform:uppercase;letter-spacing:1px}
+input[type=text]{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+.nota{font-size:13px;color:var(--mute);margin-top:8px}
+.vuoto{margin:10px 0 4px;color:var(--mute)}
+.salta{animation:salta .45s}
+@keyframes salta{30%{transform:scale(1.03)}60%{transform:scale(.99)}}
+
+/* taglie calze */
+.cerca{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:10px 0 8px}
+.cerca select{width:100%;font:inherit;font-size:16px;padding:11px 6px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.esito{min-height:20px;font-size:14px;color:var(--mute);margin-bottom:6px}
+.esito .ok{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:2px solid var(--red);border-radius:12px;padding:8px 8px 8px 12px;color:var(--ink)}
+.esito .ok b{font-family:var(--titolo);font-size:24px;padding-top:3px}
+.esito .ok button{font:inherit;font-weight:700;font-size:14px;border:0;border-radius:10px;padding:10px 12px;background:var(--red);color:#fff;white-space:nowrap}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding-top:8px}
+.tg .t{display:flex;justify-content:space-between;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 4px 6px 8px}
+.tg .t.on{border-color:var(--red)}
+.tg .t b{display:block;white-space:nowrap;font-family:var(--titolo);font-size:22px;line-height:1;padding-top:3px}
+.tg .t small{display:block;font-size:10px;letter-spacing:-.2px;color:var(--mute);white-space:nowrap}
+.tg .t > span{min-width:0}
+.tg .qta{border:0;flex:none}
+.tg .qta button{width:22px;height:40px;padding:0}
+.tg .qta input{width:34px;height:34px;border:1px solid var(--line);border-radius:8px;font-size:22px;padding:3px 0 0;background:#fff}
+
+/* strumento */
+.ma{display:grid;grid-template-columns:1fr 120px;gap:12px;align-items:center;background:var(--card);border-radius:16px;padding:16px;overflow:hidden}
+.ma img{width:120px;height:auto;display:block;transform:rotate(6deg);filter:drop-shadow(0 10px 12px rgba(0,0,0,.3))}
+.ma b{display:block;font-family:var(--titolo);font-size:28px;line-height:1;text-transform:uppercase}
+.ma p{margin:8px 0 0;color:var(--mute);font-size:15px}
+.ma p strong{color:var(--ink)}
+ul.sapere{margin:0;padding:0 0 0 20px;color:var(--mute);font-size:15px}
+ul.sapere li{margin:6px 0}
+ul.sapere b{color:var(--ink)}
+
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:14px;padding:15px 10px;font-weight:600}
+.btn.b2b{background:var(--ink);color:#fff}
+footer{padding:26px 16px 10px;text-align:center;color:var(--mute);font-size:13px}
+footer img{width:150px;display:block;margin:0 auto 10px}
+footer b{color:var(--ink)}
+
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.96) 30%)}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;max-width:508px;margin:0 auto;
+  background:var(--verde);color:#062e16;text-decoration:none;font-weight:800;font-size:18px;border-radius:16px;padding:16px;
+  animation:pulsa 2.4s infinite}
+.cta a svg{width:24px;height:24px;fill:currentColor;flex:none}
+@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}60%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+
+/* spiegami a voce */
+.spv{padding:16px 16px 0}
+.spv button{width:100%;display:flex;align-items:center;gap:12px;font:inherit;border:0;border-radius:16px;padding:12px 14px;background:#14161a;color:#fff;text-align:left;cursor:pointer}
+.spv .spv-ic{flex:0 0 44px;height:44px;border-radius:50%;background:#da2128;display:flex;align-items:center;justify-content:center}
+.spv .spv-ic svg{width:20px;height:20px;fill:#fff}
+.spv .spv-tx{flex:1;min-width:0}
+.spv .spv-tx b{display:block;font-family:"DIN Condensed","Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;font-weight:700;font-size:24px;line-height:1;text-transform:uppercase;letter-spacing:.5px;padding-top:3px;color:#fff}
+.spv .spv-tx small{display:block;font-size:12px;opacity:.75;margin-top:2px;color:#fff}
+.spv .spv-pr{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.2);margin-top:7px;overflow:hidden}
+.spv .spv-pr i{display:block;height:100%;width:0;background:#da2128}
+.spv button.spv-va .spv-ic{animation:spvPulsa 1.2s infinite}
+@keyframes spvPulsa{50%{box-shadow:0 0 0 7px rgba(218,33,40,.25)}}
+.spv-richiamo{animation:spvRichiamo .7s 4}
+@keyframes spvRichiamo{50%{transform:scale(1.05)}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="avviso" id="avviso" href="#secPacchetti">
+  <span><b>Refill da 12 a 100</b> sensori, da 14,67 € cad.: scegli il pacchetto</span><i>↓</i>
+</a>
+<div class="wrap">
+
+<div class="hero">
+  <img src="locandina.jpg?v=1" alt="Refill MATE MULTIsens+: Refill 12 16,50 euro cad., Refill 20 15,90 euro cad., Refill 50 15,02 euro cad., Refill 100 14,67 euro cad., IVA esclusa" width="1620" height="2025">
+</div>
+<div class="spv">
+  <button type="button" id="spvBtn" aria-label="Spiegami a voce la promo">
+    <span class="spv-ic" id="spvIc"></span>
+    <span class="spv-tx"><b>Spiegami a voce</b><small id="spvSub">In 25 secondi · alza il volume</small><span class="spv-pr"><i id="spvPr"></i></span></span>
+  </button>
+  <audio id="spvAudio" src="../../voce/refill-multisens-plus.mp3" preload="none"></audio>
+</div>
+
+<section id="secPacchetti">
+  <h2>Scegli il <em>pacchetto</em></h2>
+  <p class="sub" id="subPacchetti"></p>
+  <div class="pk" id="pacchetti"></div>
+  <div class="molt" id="molt" hidden>
+    <span id="moltTesto"></span>
+    <div class="qta"><button type="button" id="moltMeno" aria-label="Un pacchetto in meno">−</button><input type="text" id="moltN" value="1" readonly aria-label="Numero di pacchetti"><button type="button" id="moltPiu" aria-label="Un pacchetto in più">+</button></div>
+  </div>
+</section>
+
+<section id="secOrdine">
+  <h2 id="h2Ordine"></h2>
+  <p class="sub" id="subOrdine"></p>
+  <div class="card" id="ordine">
+    <div id="cercaBox" hidden>
+      <label class="f" style="margin-top:12px">Non sai la taglia? Cercala per misura</label>
+      <div class="cerca"><select id="larg" aria-label="Larghezza"></select><select id="serie" aria-label="Serie"></select><select id="diam" aria-label="Diametro"></select></div>
+      <div class="esito" id="esito"></div>
+    </div>
+    <div id="righe"></div>
+    <div class="veloci" id="veloci"></div>
+    <div class="vuoto" id="vuoto">Scegli prima il pacchetto qui sopra.</div>
+    <div class="barra" id="barra"><i></i></div>
+    <div class="stato" id="stato"></div>
+    <div class="totale"><span id="totTesto">Totale IVA esclusa</span><b id="tot">–</b></div>
+    <label class="f" for="officina">Officina</label>
+    <input type="text" id="officina" placeholder="Nome dell'officina" autocomplete="organization">
+  </div>
+  <p class="nota">Se preferisci, ordini da solo sul portale B2B MAK: Promozioni › Promozioni Refill › MATE MULTIsens +.</p>
+</section>
+
+<section id="secRicambi" hidden>
+  <h2>Valvole di <em>ricambio</em></h2>
+  <p class="sub" id="subRicambi"></p>
+  <div class="card" id="ricambi"></div>
+</section>
+
+<section id="secStrumento" hidden>
+  <div class="ma"><div><b id="maTitolo"></b><p id="maTesto"></p></div><img id="maImg" alt=""></div>
+</section>
+
+<section>
+  <h2>Da <em>sapere</em></h2>
+  <ul class="sapere" id="sapere"></ul>
+</section>
+
+<section>
+  <div class="btns">
+    <a class="btn" href="tel:+393893146609">📞 Chiamami</a>
+    <a class="btn b2b" href="https://b2bshop.makwheels.it/" target="_blank" rel="noopener">🛒 Portale B2B</a>
+  </div>
+</section>
+
+<footer><img src="../../comune/listini-b2b/logo-mate-nero.svg" alt="MATE"><b>Matteo Vismara</b> · Agente MAK · 389 314 6609<br>Prezzi del portale B2B MAK, IVA esclusa, letti il 14/12/2026.</footer>
+</div>
+
+<div class="cta"><a id="wa" href="#" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+  <span id="waTesto">Scrivimi su WhatsApp</span></a></div>
+
+
+<script>
+/* Fonte: riquadri «Promozioni» del portale B2B MAK, schermate inviate da Matteo il 2026-12-14 (Campagne/Locandine/listini-b2b-dicembre/fonti-b2b/).
+   Pagina generata da Tool/mak-promo-agenti/genera_listini_b2b.py: non modificare a mano. */
+const TELEFONO = "393893146609";
+const NOME = "Matteo";
+const CONF = {"tipo": "sensori", "unita": {"uno": "sensore", "tanti": "sensori"}, "cad": "cad.", "etichetta": "Promozioni refill", "prodottoMsg": "Refill MATE MULTIsens+", "pacchetti": [{"nome": "Refill 12", "pz": 12, "cad": 16.5}, {"nome": "Refill 20", "pz": 20, "cad": 15.9}, {"nome": "Refill 50", "pz": 50, "cad": 15.02}, {"nome": "Refill 100", "pz": 100, "cad": 14.67}], "subPacchetti": "Sensori TPMS universali MULTIsens+. Più grande il refill, più basso il prezzo a sensore.", "h2Ordine": "Le tue <em>valvole</em>", "subOrdine": "Metti i sensori per ogni valvola: puoi mischiarle, contano i sensori del pacchetto.", "sapere": ["<b>MULTIsens+ MS</b>: sensore TPMS universale MATE, vergine, si programma sulla vettura.", "Tre valvole a scelta, anche miste: <b>Rubber</b> (MSR), <b>Metal Silver</b> (MSM), <b>Metal Black</b> (MSB).", "Prezzi a sensore, IVA esclusa. Non hai lo strumento? Guarda il <a href=\"../tool-multisens-plus/\" style=\"color:var(--red)\">Tool MULTIsens+</a>."], "varianti": [{"cod": "MSR", "nome": "Rubber", "desc": "valvola in gomma", "img": "../../comune/listini-b2b/ms-rubber.png"}, {"cod": "MSM", "nome": "Metal Silver", "desc": "valvola metallo silver", "img": "../../comune/listini-b2b/ms-silver.png"}, {"cod": "MSB", "nome": "Metal Black", "desc": "valvola metallo nera", "img": "../../comune/listini-b2b/ms-black.png"}], "box": {"titolo": "Si programmano con <span style=\"color:var(--red)\">MATE MA41</span>", "img": "../../comune/listini-b2b/ma41.webp", "testo": "MULTIsens+ è <strong>universale</strong>: lo programmi sulla vettura con l'MA41 <strong>aggiornato all'ultima versione</strong>."}, "nomeSensore": "MULTIsens+"};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const $ = id => document.getElementById(id);
+  const euro = n => n.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
+  const U = CONF.unita; /* {uno, tanti} */
+  const pezzi = n => n + " " + (n === 1 ? U.uno : U.tanti);
+  let scelto = -1, molt = 1;
+
+  /* pacchetti */
+  $("subPacchetti").textContent = CONF.subPacchetti;
+  const migliore = CONF.pacchetti.reduce((m, p, i, a) => (a[m].cad <= p.cad ? m : i), 0);
+  $("pacchetti").innerHTML = CONF.pacchetti.map((p, i) => `<button type="button" class="pc" data-i="${i}">
+    ${i === migliore ? '<span class="top">MIGLIOR PREZZO</span>' : ""}
+    <small>${CONF.etichetta}</small><h3>${p.nome}</h3>
+    <span class="x">${p.extra || (CONF.tipo === "sensori" ? pezzi(p.pz) : "&nbsp;")}</span>
+    ${p.tot ? `<span class="pr">€ ${euro(p.tot).replace(" €", "")}</span><span class="tt">${euro(p.tot / p.pz)} a ${U.uno} con lo strumento</span>`
+            : `<span class="pr">€ ${euro(p.cad).replace(" €", "")}<i>${CONF.cad}</i></span><span class="tt">${euro(p.cad * p.pz)} il pacchetto</span>`}
+  </button>`).join("");
+  document.querySelectorAll(".pc").forEach(b => b.addEventListener("click", () => {
+    scelto = Number(b.dataset.i); molt = 1; adatta(); aggiorna();
+    setTimeout(() => (CONF.tipo === "singolo" ? $("ordine") : $("secOrdine")).scrollIntoView({behavior: "smooth", block: "start"}), 250);
+  }));
+  $("moltMeno").addEventListener("click", () => { if (molt > 1) { molt--; adatta(); aggiorna(); } });
+  $("moltPiu").addEventListener("click", () => { if (molt < 20) { molt++; aggiorna(); } });
+
+  const P = () => CONF.pacchetti[scelto];
+  const obiettivo = () => (scelto < 0 ? 0 : P().pz * molt);
+  const totPrezzo = () => (scelto < 0 ? 0 : (P().tot ? P().tot : P().cad * P().pz) * molt);
+
+  /* righe: sensori (varianti) o taglie calze */
+  $("h2Ordine").innerHTML = CONF.h2Ordine;
+  $("subOrdine").innerHTML = CONF.subOrdine;
+  let V = [];
+  if (CONF.tipo === "sensori") {
+    V = CONF.varianti.map(v => ({...v, q: 0}));
+    $("righe").innerHTML = (CONF.strumento ? `<div class="riga"><img src="${CONF.strumento.img}" alt=""><div><h3>${CONF.strumento.nome}</h3><div class="c">${CONF.strumento.cod}</div><small>${CONF.strumento.dentro}</small></div><div class="fisso" id="nStrum">1</div></div>` : "") +
+      V.map((v, i) => `<div class="riga" data-i="${i}"><img src="${v.img}" alt=""><div><h3>${v.nome}</h3><div class="c">${v.cod}</div><small>${v.desc}</small></div>
+      <div class="qta"><button type="button" data-d="-1" aria-label="Meno">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="0" aria-label="${U.tanti} ${v.nome}"><button type="button" data-d="1" aria-label="Più">+</button></div></div>`).join("");
+    $("veloci").innerHTML = V.map((v, i) => `<button type="button" data-tutti="${i}">Tutti ${v.nome}</button>`).join("") + '<button type="button" data-azzera>Azzera</button>';
+  } else if (CONF.tipo === "calze") {
+    const L = LINEE[CONF.linea];
+    V = L.taglie.map(t => ({cod: L.codici[t], nome: "Tg " + t, t, q: 0}));
+    $("righe").innerHTML = '<div class="tg">' + V.map((v, i) => `<div class="t" data-i="${i}"><span><b>${v.nome}</b><small>${v.cod}</small></span>
+      <div class="qta"><button type="button" data-d="-1" aria-label="Togli">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="0" aria-label="Paia taglia ${v.t}"><button type="button" data-d="1" aria-label="Aggiungi">+</button></div></div>`).join("") + "</div>";
+    $("veloci").innerHTML = '<button type="button" data-azzera>Azzera le taglie</button>';
+    cercaTaglia(L);
+  } else {
+    $("righe").innerHTML = `<div class="riga"><img src="${CONF.prodotto.img}" alt=""><div><h3>${CONF.prodotto.nome}</h3><div class="c">${CONF.prodotto.cod}</div><small>${CONF.prodotto.desc}</small></div><div class="fisso" id="nSing">0</div></div>`;
+    $("veloci").hidden = true;
+  }
+  const righe = [...document.querySelectorAll("#righe [data-i]")];
+  righe.forEach(r => {
+    const i = Number(r.dataset.i), inp = r.querySelector("input");
+    r.querySelectorAll("button[data-d]").forEach(b => b.addEventListener("click", () => { V[i].q = Math.max(0, V[i].q + Number(b.dataset.d)); aggiorna(true); }));
+    inp.addEventListener("focus", () => inp.select());
+    inp.addEventListener("input", () => { V[i].q = Math.min(9999, parseInt(inp.value.replace(/\D/g, ""), 10) || 0); aggiorna(true); });
+    inp.addEventListener("blur", () => { inp.value = V[i].q; });
+  });
+  document.querySelectorAll("[data-tutti]").forEach(b => b.addEventListener("click", () => {
+    if (scelto < 0) { $("secPacchetti").scrollIntoView({behavior: "smooth"}); return; }
+    V.forEach(v => (v.q = 0)); V[Number(b.dataset.tutti)].q = obiettivo(); aggiorna(true);
+  }));
+  const az = document.querySelector("[data-azzera]");
+  if (az) az.addEventListener("click", () => { V.forEach(v => (v.q = 0)); aggiorna(true); });
+
+  /* se il pacchetto diventa più piccolo, si tolgono i pezzi in eccesso dall'ultima riga */
+  function adatta() {
+    let s = V.reduce((a, v) => a + v.q, 0), ob = obiettivo();
+    for (let i = V.length - 1; i >= 0 && s > ob; i--) { const t = Math.min(V[i].q, s - ob); V[i].q -= t; s -= t; }
+  }
+
+  function cercaTaglia(L) {
+    $("cercaBox").hidden = false;
+    const MIS = Object.keys(FIT).filter(k => FIT[k][CONF.linea]).map(k => { const m = k.match(/^(\d+)\/(\d+)R([\d.]+)$/); return m && {k, l: m[1], s: m[2], d: m[3]}; }).filter(Boolean);
+    const uniche = (arr, f) => [...new Set(arr.map(f))].sort((a, b) => parseFloat(a) - parseFloat(b));
+    const opz = (sel, valori, vuoto) => { sel.innerHTML = ""; sel.add(new Option(vuoto, "")); valori.forEach(v => sel.add(new Option(v, v))); };
+    opz($("larg"), uniche(MIS, m => m.l), "Largh."); opz($("serie"), [], "Serie"); opz($("diam"), [], "R");
+    $("larg").addEventListener("change", () => { opz($("serie"), uniche(MIS.filter(m => m.l === $("larg").value), m => m.s), "Serie"); opz($("diam"), [], "R"); esito(); });
+    $("serie").addEventListener("change", () => { opz($("diam"), uniche(MIS.filter(m => m.l === $("larg").value && m.s === $("serie").value), m => m.d), "R"); esito(); });
+    $("diam").addEventListener("change", esito);
+    function esito() {
+      const k = $("larg").value + "/" + $("serie").value + "R" + $("diam").value, tt = FIT[k] && FIT[k][CONF.linea];
+      if (!tt) { $("esito").textContent = $("larg").value ? "Completa la misura." : "Scegli larghezza, serie e diametro della gomma."; return; }
+      const misura = $("larg").value + "/" + $("serie").value + " R" + $("diam").value, taglie = tt.split("/");
+      $("esito").innerHTML = "";
+      taglie.forEach(t => {
+        const d = document.createElement("div"); d.className = "ok";
+        d.innerHTML = `<span>${misura} → <b>Tg ${t}</b> · ${L.codici[t] || ""}</span>`;
+        const b = document.createElement("button"); b.type = "button"; b.textContent = "+ 1 paio";
+        b.addEventListener("click", () => {
+          if (scelto < 0) { $("secPacchetti").scrollIntoView({behavior: "smooth"}); return; }
+          const v = V.find(x => x.t === t); if (v && V.reduce((a, x) => a + x.q, 0) < obiettivo()) { v.q++; aggiorna(true); }
+        });
+        d.appendChild(b); $("esito").appendChild(d);
+      });
+      if (taglie.length > 1) $("esito").insertAdjacentHTML("beforeend", "<div style='margin-top:4px'>La tabella NPK dà due taglie: scegli tu o chiedimi.</div>");
+    }
+    esito();
+  }
+
+  /* ricambi (facoltativi, fuori dal pacchetto) */
+  const R = (CONF.ricambi || []).map(r => ({...r, q: 0}));
+  if (R.length) {
+    $("secRicambi").hidden = false;
+    $("subRicambi").textContent = CONF.subRicambi;
+    $("ricambi").innerHTML = R.map((r, i) => `<div class="riga" data-r="${i}"><img src="${r.img}" alt=""><div><h3>${r.nome}</h3><div class="c">${r.cod}</div><small>${r.desc}</small></div>
+      <div class="qta"><button type="button" data-d="-1" aria-label="Meno">−</button><input type="text" inputmode="numeric" pattern="[0-9]*" value="0" aria-label="Confezioni ${r.nome}"><button type="button" data-d="1" aria-label="Più">+</button></div></div>`).join("");
+    document.querySelectorAll("[data-r]").forEach(r => {
+      const i = Number(r.dataset.r), inp = r.querySelector("input");
+      r.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { R[i].q = Math.max(0, R[i].q + Number(b.dataset.d)); aggiorna(); }));
+      inp.addEventListener("focus", () => inp.select());
+      inp.addEventListener("input", () => { R[i].q = Math.min(999, parseInt(inp.value.replace(/\D/g, ""), 10) || 0); aggiorna(); });
+      inp.addEventListener("blur", () => { inp.value = R[i].q; });
+    });
+  }
+  const totRic = () => R.reduce((a, r) => a + r.q * r.prezzo, 0);
+
+  if (CONF.strumento) {
+    $("secStrumento").hidden = false;
+    $("maTitolo").innerHTML = CONF.strumento.titolo; $("maTesto").innerHTML = CONF.strumento.testo; $("maImg").src = CONF.strumento.img;
+  } else if (CONF.box) {
+    $("secStrumento").hidden = false;
+    $("maTitolo").innerHTML = CONF.box.titolo; $("maTesto").innerHTML = CONF.box.testo; $("maImg").src = CONF.box.img;
+  }
+  $("sapere").innerHTML = CONF.sapere.map(s => "<li>" + s + "</li>").join("");
+  $("officina").addEventListener("input", () => aggiorna());
+
+  function aggiorna(daTastiera) {
+    const ob = obiettivo(), p = scelto < 0 ? null : P();
+    if (CONF.tipo === "singolo") { V = p ? [{q: ob}] : []; $("nSing").textContent = ob; }
+    const s = V.reduce((a, v) => a + v.q, 0), ok = p && s === ob;
+    document.querySelectorAll(".pc").forEach((b, i) => b.classList.toggle("on", i === scelto));
+    $("molt").hidden = !p;
+    if (p) $("moltTesto").innerHTML = `<b>${p.nome}</b> × ${molt} = ${pezzi(ob)}`;
+    $("moltN").value = molt;
+    $("moltMeno").disabled = molt <= 1;
+    if (CONF.strumento) $("nStrum").textContent = p ? molt : 1;
+    righe.forEach(r => {
+      const i = Number(r.dataset.i), inp = r.querySelector("input");
+      if (!daTastiera || document.activeElement !== inp) inp.value = V[i].q;
+      r.classList.toggle("on", V[i].q > 0);
+      r.querySelector('[data-d="-1"]').disabled = V[i].q === 0;
+      r.querySelector('[data-d="1"]').disabled = !p || s >= ob;
+    });
+    document.querySelectorAll("[data-r]").forEach(r => { const i = Number(r.dataset.r), inp = r.querySelector("input"); if (document.activeElement !== inp) inp.value = R[i].q; r.classList.toggle("on", R[i].q > 0); });
+    $("vuoto").hidden = !!p;
+    $("barra").firstChild.style.width = (ob ? Math.min(100, s / ob * 100) : 0) + "%";
+    $("barra").classList.toggle("ok", !!ok);
+    $("stato").classList.toggle("ok", !!ok);
+    if (!p) { $("stato").textContent = ""; $("tot").textContent = R.length && totRic() ? euro(totRic()) : "–"; $("totTesto").textContent = "Totale IVA esclusa"; }
+    else {
+      $("stato").textContent = ok ? "✓ " + (CONF.tipo === "singolo" ? "Pacchetto pronto: " + pezzi(ob) : "Completo: " + pezzi(s) + " su " + ob)
+        : s > ob ? pezzi(s - ob) + " di troppo: togline qualcuno" : pezzi(s) + " su " + ob + ": " + (ob - s === 1 ? "ne manca 1" : "ne mancano " + (ob - s));
+      $("tot").textContent = euro(totPrezzo() + totRic());
+      $("totTesto").innerHTML = (molt > 1 ? molt + " × " : "") + p.nome + (p.tot ? "" : " a " + euro(p.cad) + " " + CONF.cad) + (totRic() ? "<br>+ ricambi " + euro(totRic()) : "") + "<br>IVA esclusa";
+    }
+    if (p && daTastiera) { $("ordine").classList.remove("salta"); void $("ordine").offsetWidth; $("ordine").classList.add("salta"); }
+    messaggio(p, s, ob, !!ok);
+  }
+
+  function messaggio(p, s, ob, ok) {
+    const off = $("officina").value.trim();
+    const ric = R.filter(r => r.q).map(r => "• " + r.cod + " " + r.nome + ": " + r.q + " conf. × " + euro(r.prezzo));
+    let testo, et;
+    if (!p) {
+      testo = ric.length ? "Ciao " + NOME + ", vorrei ordinare " + CONF.ricambiMsg + ":\n" + ric.join("\n") + "\nTotale: " + euro(totRic()) + " IVA esclusa\n\nOfficina: " + off
+                         : "Ciao " + NOME + ", ho visto i pacchetti *" + CONF.prodottoMsg + "*. Mi dai qualche informazione?" + (off ? "\n\nOfficina: " + off : "");
+      et = ric.length ? "Invia l'ordine su WhatsApp" : "Scrivimi su WhatsApp";
+    } else {
+      testo = "Ciao " + NOME + ", vorrei ordinare *" + CONF.prodottoMsg + " · " + p.nome + "*" + (molt > 1 ? " × " + molt : "") +
+        (p.tot ? " a " + euro(p.tot) + (molt > 1 ? " cad." : "") : " (" + pezzi(p.pz) + " a " + euro(p.cad) + " " + CONF.cad + (p.extra ? " " + p.extra.replace(/<[^>]+>/g, "") : "") + ")") + " IVA esclusa:\n";
+      if (CONF.strumento) testo += "• " + CONF.strumento.cod + " " + CONF.strumento.nome + " " + CONF.strumento.msg + ": " + molt + " pz\n";
+      if (CONF.tipo === "singolo") testo += "• " + CONF.prodotto.cod + " " + CONF.prodotto.nome + ": " + pezzi(ob) + "\n";
+      else V.forEach(v => { if (v.q) testo += "• " + v.cod + " " + (CONF.tipo === "calze" ? CONF.nomeLinea + " taglia " + v.t : CONF.nomeSensore + " " + v.nome) + ": " + pezzi(v.q) + "\n"; });
+      if (!ok) testo += "(da completare: " + s + "/" + ob + ")\n";
+      if (ric.length) testo += "\nValvole di ricambio:\n" + ric.join("\n") + "\n";
+      testo += "\nTotale: " + euro(totPrezzo() + totRic()) + " IVA esclusa\n\nOfficina: " + off;
+      et = !ok ? (s < ob ? "Completa il pacchetto e ordina" : "Troppi " + U.tanti + ": correggi") : off ? "Manda l'ordine su WhatsApp" : "Scrivi l'officina e ordina";
+    }
+    $("wa").href = "https://wa.me/" + TELEFONO + "?text=" + encodeURIComponent(testo);
+    $("waTesto").textContent = et;
+  }
+
+  $("avviso").addEventListener("click", e => { e.preventDefault(); $("secPacchetti").scrollIntoView({behavior: "smooth", block: "start"}); });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => es.forEach(e => $("avviso").classList.toggle("via", e.isIntersecting || e.boundingClientRect.top < 0)), {threshold: [0, .15]})
+      .observe($("secPacchetti"));
+  }
+  aggiorna();
+});
+</script>
+<script>
+/* Spiegami a voce: a fine ascolto richiama il bottone WhatsApp in fondo */
+(() => {
+  const b = document.getElementById("spvBtn"), a = document.getElementById("spvAudio"),
+    ic = document.getElementById("spvIc"), pr = document.getElementById("spvPr"), sub = document.getElementById("spvSub");
+  const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
+    PAUSA = '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+  ic.innerHTML = PLAY;
+  b.addEventListener("click", () => { a.paused ? a.play() : a.pause(); });
+  a.addEventListener("play", () => { ic.innerHTML = PAUSA; b.classList.add("spv-va"); sub.textContent = "Sto spiegando… tocca per la pausa"; });
+  a.addEventListener("pause", () => { ic.innerHTML = PLAY; b.classList.remove("spv-va"); if (!a.ended) sub.textContent = "In pausa · tocca per continuare"; });
+  a.addEventListener("timeupdate", () => { if (a.duration) pr.style.width = (a.currentTime / a.duration * 100) + "%"; });
+  a.addEventListener("ended", () => {
+    sub.textContent = "Tocca per riascoltare"; pr.style.width = "0";
+    const c = document.querySelector(".cta a") || document.querySelector(".cta");
+    if (c) { c.classList.remove("spv-richiamo"); void c.offsetWidth; c.classList.add("spv-richiamo"); }
+  });
+})();
+</script>
+</body>
+</html>

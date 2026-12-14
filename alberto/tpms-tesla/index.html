@@ -258,7 +258,7 @@ document.addEventListener("DOMContentLoaded", () => {
       $("vai").addEventListener("click", e => { e.preventDefault(); $("secOrdine").scrollIntoView({behavior: "smooth", block: "start"}); });
     } else {
       $("esito").className = "esito no";
-      $("esito").innerHTML = "<b>No: sensore normale a 433 MHz</b><p>La " + vettura + " non ha il Bluetooth: va il MATE MULTIsens MP6, che programmi con l'MA41.</p><a href=\"../refill-multisens/\">Vedi il refill MULTIsens →</a>";
+      $("esito").innerHTML = "<b>No: sensore normale a 433 MHz</b><p>La " + vettura + " non ha il Bluetooth: va il MATE MULTIsens+, che programmi con l'MA41 aggiornato.</p><a href=\"../refill-multisens-plus/\">Vedi i refill MULTIsens+ →</a>";
     }
     aggiornaWa();
   }
